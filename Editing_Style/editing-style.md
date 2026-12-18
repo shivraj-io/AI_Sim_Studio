@@ -1,19 +1,19 @@
 # AI Sim Studio — Editing & Pacing Style Guide
 
-> **Format:** 50–60s Vertical Psychological Thrillers (`130–150 words`), blending **Indian "Modern Vikram-Betaal"** moral tension with **Japanese Kishōtenketsu** pacing.
+> **Format:** 35–50s Vertical Psychological Thrillers (`85–115 words`), blending **Indian "Modern Vikram-Betaal"** moral tension with **Japanese Kishōtenketsu** pacing and loop-ready endings.
 
 ---
 
-## 1. Narrative Beat Structure (50–60 Seconds)
+## 1. Narrative Beat Structure (35–50 Seconds)
 
-Every episode follows a strict 4-act retention curve with **zero greetings or preamble** (*no "Namaste dosto", no "Aaj ki kahani"*):
+Every episode follows a strict 4-act retention curve with **zero greetings, preamble, or slow clock/place setups** (*no "Namaste dosto", no "Aaj ki kahani", no "Raat ke 2 baje..."*):
 
 | Timestamp | Act (Kishōtenketsu) | Goal | Visual & Motion Behaviour |
 | :--- | :--- | :--- | :--- |
-| **`0.0s – 5.0s`** | **Ki (Hook)** | Immediate pattern interrupt within 2s (strange rule, uncanny alert, or mid-action anomaly) | Instant hard cut into atmospheric scene; slow push-in (`1.00× → 1.08×`); immediate prop/HUD reveal |
-| **`5.0s – 25.0s`** | **Shō (Build-up)** | Escalate claustrophobia, paranoia, and curiosity through small details | Visual state change every **`2.5–4.0s`** (eye dart, shadow pass, door crack, parallax pan, secondary cut) |
-| **`25.0s – 45.0s`** | **Ten (Psychological Twist)** | Reframe the entire situation—flip who the victim/culprit is or reveal hidden human guilt | **`150–250ms`** ambient breath gap → sharp snap-zoom (`1.25×–1.42×`) + crimson lighting shift onto the clue/face |
-| **`45.0s – 60.0s`** | **Ketsu (Moral Cliffhanger)** | Vikram-Betaal dilemma: leave the viewer judging the character and compelled to comment | Slow dread pull-back (`1.15× → 1.00×`) or tight eye-level hold; lingering ambient room tone; final question on screen |
+| **`0.0s – 4.0s`** | **Ki (Hook)** | Immediate `0–2s` pattern-interrupt threat, paradox, or accusatory anomaly | Instant hard cut into bright, high-contrast scene (`tungsten`/`amber` key light); slow push-in (`1.00× → 1.08×`); immediate chapter banner + prop/HUD reveal |
+| **`4.0s – 18.0s`** | **Shō (Build-up)** | Escalate claustrophobia, paranoia, and curiosity through relatable Dark Psychology traps | Visual state change every **`2.5–3.5s`** (eye dart, shadow pass, door crack, parallax pan, floating contextual callout) |
+| **`18.0s – 36.0s`** | **Ten (Psychological Twist)** | Reframe the entire situation—flip who the victim/culprit is or reveal hidden human guilt | **`150–250ms`** ambient breath gap → sharp snap-zoom (`1.25×–1.42×`) + crimson lighting shift + twist chapter banner |
+| **`36.0s – 50.0s`** | **Ketsu (Loop-Ready Dilemma)** | Vikram-Betaal dilemma: leave the viewer judging the character, compelled to comment, and looping back into Line 1 | Slow dread pull-back (`1.15× → 1.00×`) or tight eye-level hold; lingering tension drone + ambient tone; final question on screen |
 
 ---
 
@@ -27,8 +27,8 @@ Static frames kill retention on Shorts/Reels. Even during tense dialogue holds, 
 2. **Articulated Gestures:**
    - Sync head tilts, hand raises (holding phone, knocking, gripping bag), and posture slumps directly to script beats.
    - Use smooth spring/ease curves (`cubic-bezier(0.22, 1, 0.36, 1)`) for natural cutout weight—never robotic linear keyframes.
-3. **4-Second Visual Change Rule:**
-   - Never hold an identical camera framing and lighting state for longer than **`4.0 seconds`**.
+3. **2.5–3.5s Visual Change Rule:**
+   - Never hold an identical camera framing and lighting state for longer than **`3.5 seconds`** (hard cap `4.0s`).
    - Alternate between: establishing wide (`1.0×`), over-the-shoulder / medium (`1.12×`), prop insert (`1.35×`), and lighting flicker.
 4. **Parallax Drift:**
    - Apply subtle sinusoidal camera drift (`±4 px` X, `±3 px` Y) across the 4 Z-layers so foreground silhouettes and fog always separate from the background.
@@ -50,15 +50,17 @@ Static frames kill retention on Shorts/Reels. Even during tense dialogue holds, 
 
 ## 4. Audio & SFX Timing Rules
 
-> **HARD RULE: STRICTLY NO BACKGROUND MUSIC.**
-> No synth pads, no piano notes, no horror drones, no lo-fi beats. Dread comes entirely from **narration pacing + realistic environmental ambience + surgical non-musical SFX**.
+> **AUDIO BED RULE: SUBTLE ATMOSPHERIC TENSION DRONE ALLOWED; NO DISTRACTING POP/VOCAL/MELODIC MUSIC.**
+> Keep the mix strictly free of pop tracks, vocals, upbeat melodies, or loud synth leads. Dread comes from **narration pacing + realistic environmental ambience + a subtle `-26 dB` non-lyrical low-frequency atmospheric tension drone bed (`SFX_Library/tension_drone_bed.wav`) + surgical precision SFX**.
 
-### 3-Layer Audio Mix
+### 4-Layer Audio Mix
 1. **Layer 1 — Voiceover (`0 dB` reference / `-14 LUFS`):**
-   - Crisp, close-mic narration (Cartesia AI / ElevenLabs). Keep natural `200–350 ms` pauses before key reveals so tension breathes.
+   - Crisp, close-mic narration (Gemini 3.8 TTS / ElevenLabs). Keep natural `200–350 ms` pauses before key reveals so tension breathes.
 2. **Layer 2 — Continuous Environmental Ambience (`-26 dB` to `-22 dB` below VO):**
    - Scene-specific room tone: steady rain on tin roof, rhythmic train track clack, fluorescent tube hum, night crickets, distant highway wind, or empty corridor air.
-3. **Layer 3 — Punctuated Realistic SFX (`-12 dB` to `-6 dB` below VO):**
+3. **Layer 3 — Atmospheric Tension Drone Bed (`-26 dB` below VO):**
+   - Non-lyrical low-frequency sub-bass and dark air texture (`SFX_Library/tension_drone_bed.wav`, 48 kHz stereo seamless loop) sitting cleanly beneath narration without masking Devanagari/Hinglish speech clarity.
+4. **Layer 4 — Punctuated Realistic SFX (`-12 dB` to `-6 dB` below VO):**
    - Footsteps on concrete/wood, creaking door hinges, lift chime, keypad beep, paper rustle, cloth movement, muffled heartbeat (`65 → 115 BPM` escalation), and dry air-suck / twist whoosh.
 
 ### Precision SFX Timing
