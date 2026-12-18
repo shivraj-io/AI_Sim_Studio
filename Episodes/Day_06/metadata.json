@@ -1,0 +1,107 @@
+{
+  "episode_id": "Day_06",
+  "episode_title_hi": "दवा के अंदर छिपा खतरनाक राज",
+  "episode_title_en": "(Hidden Micro-Capsules)",
+  "trend_angle": "Dark corporate wellness waiver manipulation meets everyday night shift paranoia in urban India.",
+  "topic": "An exhausted night-shift worker discovers his daily medical prescription refills contain tracking micro-capsules.",
+  "setting": "A brightly lit, sterile 24-hour medical shop counter at 2:30 AM under buzzing fluorescent tube lights.",
+  "twist_core": "The pharmacist reveals the tracking capsules were voluntarily requested by the protagonist himself under a binding corporate mental-wellness waiver signed three months ago.",
+  "keywords": [
+    "दवा",
+    "tracking",
+    "night shift",
+    "pharmacy",
+    "mental wellness",
+    "waiver",
+    "micro capsule",
+    "कॉरपोरेट",
+    "डार्क साइकोलॉजी",
+    "सस्पेंस",
+    "रात का सन्नाटा"
+  ],
+  "word_count": 163,
+  "generator_model": "gemini-3.5-flash-lite",
+  "created_at": "2026-12-12T17:24:18+05:30",
+  "topic_guard_pre": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.178,
+    "reason": "The candidate centers on a medical pharmacy, tracking micro-capsules, and a forgotten self-signed corporate mental-wellness waiver, which has no meaningful overlap in premise, setting, or core twist with any past episode (Day_01 through Day_07 focus on a corporate elevator murder trap and various cyber/digital scams).",
+    "suggested_pivot": "",
+    "offline_score": 0.209,
+    "offline_shared_concepts": [
+      "am",
+      "lit"
+    ],
+    "semantic_model": "gemini-4-hydrogen"
+  },
+  "topic_guard_post": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.12,
+    "reason": "The candidate explores a corporate surveillance and informed-consent medical waiver thriller in a 24-hour pharmacy, which has no thematic, structural, or twist overlap with past episodes focused on elevator murder traps (Day_01), AI voice-clone/USSD/digital arrest/CAPTCHA scams (Day_02, Day_04, Day_05, Day_07), or text-baiting manipulation (Day_03).",
+    "suggested_pivot": "",
+    "offline_score": 0.094,
+    "offline_shared_concepts": [
+      "am",
+      "lit",
+      "डिजिटल"
+    ],
+    "semantic_model": "gemini-4-hydrogen"
+  },
+  "visual_beat_plan": [
+    {
+      "timestamp": "0–5s (Hook)",
+      "description": "Hard cut to a 2D cutout worker staring intensely at a transparent pill capsule under harsh fluorescent counter light with a slow push-in zoom."
+    },
+    {
+      "timestamp": "5–25s (Build-up)",
+      "description": "Camera tracks across the sterile medical shop counter, highlighting the glittering micro-chip inside the medicine strip as shadows lengthen on the walls."
+    },
+    {
+      "timestamp": "25–45s (Twist)",
+      "description": "The pharmacist cutout slowly slides a glowing digital tablet forward, casting a pale blue screen reflection across both characters' faces."
+    },
+    {
+      "timestamp": "45–60s (Dilemma)",
+      "description": "Static medium shot focusing on the worker's frozen hands hovering over the waiver tablet under a dimming overhead tube light."
+    }
+  ],
+  "sfx_cues": [
+    "Fluorescent tube light electrical buzzing sound",
+    "Sharp plastic blister pack scratching sound on wooden counter",
+    "Digital touchscreen tap and screen slide sound",
+    "Distant city midnight traffic ambient hum"
+  ],
+  "youtube": {
+    "title": "दवा के अंदर मिली खौफनाक चिप! #shorts",
+    "description": "रात के ढाई बजे मेडिकल स्टोर पर मिली इस रहस्यमयी गोली के पीछे क्या था कंपनी का काला सच? #shorts #darkpsychology #suspense",
+    "tags": [
+      "shorts",
+      "dark psychology",
+      "corporate wellness",
+      "suspense",
+      "hindi stories",
+      "mystery",
+      "thriller",
+      "ai sim studio"
+    ]
+  },
+  "instagram": {
+    "caption": "जब रात की दवा के डिब्बे में ट्रैकिंग चिप मिलने लगी, तो सच जानकर पैरों तले जमीन खिसक गई। क्या पैसों के लिए प्राइवेसी बेचना सही है? कमेंट में अपनी राय दें।",
+    "hashtags": [
+      "indiansuspense",
+      "darkpsychology",
+      "corporatelife",
+      "nightshift",
+      "thrillerstories",
+      "mindgames",
+      "privacy",
+      "mentalwellness",
+      "viralshorts",
+      "storytelling",
+      "aisimstudio"
+    ]
+  },
+  "word_count_warning": "Word count 163 is outside target window 125-155 words after 2 revision attempts."
+}

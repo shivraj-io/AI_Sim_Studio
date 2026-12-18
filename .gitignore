@@ -1,0 +1,26 @@
+.env
+.venv/
+Exports/*.mp4
+Approved_Videos/*.mp4
+Studio_Backend/data/
+**/node_modules/
+Studio_UI/dist/
+**/__pycache__/
+.pytest-tmp/
+.test-tmp/
+.pytest_cache/
+Exports/qa_frames/
+Exports/voice_demos*/
+Exports/*_render.log
+# Nested external repo and UI review/test artifacts
+unslop/
+Studio_UI/review/
+Studio_UI/test-results/
+Studio_UI/playwright-report/
+
+# Heavy generated audio and media (keep READMEs & source code)
+Simulation_Engine/public/audio/*.wav
+Simulation_Engine/public/media/
+Episodes/**/*.wav
+Episodes/**/*.mp3
+Episodes/**/*.mp4

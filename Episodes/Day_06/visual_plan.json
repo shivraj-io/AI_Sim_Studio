@@ -1,0 +1,29 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "shots": [
+    {
+      "state": "sale",
+      "headline": "90% off jacket ad",
+      "subtext": "Neha saw sale at night",
+      "alert": "INSTAGRAM"
+    },
+    {
+      "state": "payment",
+      "headline": "Paid via UPI instantly",
+      "subtext": "Waiting for confirm",
+      "alert": "UPI PAID"
+    },
+    {
+      "state": "missing",
+      "headline": "Page vanished in mins",
+      "subtext": "Support chat empty",
+      "alert": "DELETED"
+    },
+    {
+      "state": "clone",
+      "headline": "Jacket sold on clone",
+      "subtext": "Same video new page",
+      "alert": "SCAM"
+    }
+  ]
+}

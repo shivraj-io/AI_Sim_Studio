@@ -1,0 +1,1417 @@
+{
+  "durationSec": 57.74,
+  "episodeLabel": "DAY 09",
+  "audioFile": "audio/day09_mixed.wav",
+  "captions": [
+    {
+      "id": "c-1",
+      "startSec": 0.0,
+      "endSec": 1.251,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "रात",
+          "startSec": 0.0,
+          "endSec": 0.249
+        },
+        {
+          "text": "के",
+          "startSec": 0.249,
+          "endSec": 0.39
+        },
+        {
+          "text": "तीन",
+          "startSec": 0.39,
+          "endSec": 0.819
+        },
+        {
+          "text": "बजकर",
+          "startSec": 0.819,
+          "endSec": 1.251
+        }
+      ]
+    },
+    {
+      "id": "c-2",
+      "startSec": 1.251,
+      "endSec": 2.783,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "पंद्रह",
+          "startSec": 1.251,
+          "endSec": 1.899
+        },
+        {
+          "text": "मिनट",
+          "startSec": 1.899,
+          "endSec": 2.256
+        },
+        {
+          "text": "हुए",
+          "startSec": 2.256,
+          "endSec": 2.61
+        },
+        {
+          "text": "हैं",
+          "startSec": 2.61,
+          "endSec": 2.783
+        }
+      ]
+    },
+    {
+      "id": "c-3",
+      "startSec": 2.783,
+      "endSec": 4.225,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "और",
+          "startSec": 2.783,
+          "endSec": 3.0
+        },
+        {
+          "text": "स्टेशन",
+          "startSec": 3.0,
+          "endSec": 3.498
+        },
+        {
+          "text": "का",
+          "startSec": 3.498,
+          "endSec": 3.638
+        },
+        {
+          "text": "पुराना",
+          "startSec": 3.638,
+          "endSec": 4.225
+        }
+      ]
+    },
+    {
+      "id": "c-4",
+      "startSec": 4.225,
+      "endSec": 6.004,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "वक्ता",
+          "startSec": 4.225,
+          "endSec": 4.87
+        },
+        {
+          "text": "हर",
+          "startSec": 4.87,
+          "endSec": 5.191
+        },
+        {
+          "text": "पल",
+          "startSec": 5.191,
+          "endSec": 5.408
+        },
+        {
+          "text": "पीछे",
+          "startSec": 5.408,
+          "endSec": 6.004
+        }
+      ]
+    },
+    {
+      "id": "c-5",
+      "startSec": 6.004,
+      "endSec": 7.14,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "भाग",
+          "startSec": 6.004,
+          "endSec": 6.253
+        },
+        {
+          "text": "रहा",
+          "startSec": 6.253,
+          "endSec": 6.502
+        },
+        {
+          "text": "है।",
+          "startSec": 6.502,
+          "endSec": 6.87
+        }
+      ]
+    },
+    {
+      "id": "c-6",
+      "startSec": 7.14,
+      "endSec": 8.195,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "यह",
+          "startSec": 7.14,
+          "endSec": 7.378
+        },
+        {
+          "text": "सुई",
+          "startSec": 7.378,
+          "endSec": 7.652
+        },
+        {
+          "text": "एक",
+          "startSec": 7.652,
+          "endSec": 8.04
+        },
+        {
+          "text": "ही",
+          "startSec": 8.04,
+          "endSec": 8.195
+        }
+      ]
+    },
+    {
+      "id": "c-7",
+      "startSec": 8.195,
+      "endSec": 9.974,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "मिनट",
+          "startSec": 8.195,
+          "endSec": 8.588
+        },
+        {
+          "text": "को",
+          "startSec": 8.588,
+          "endSec": 8.743
+        },
+        {
+          "text": "बार-बार",
+          "startSec": 8.743,
+          "endSec": 9.545
+        },
+        {
+          "text": "दोहरा",
+          "startSec": 9.545,
+          "endSec": 9.974
+        }
+      ]
+    },
+    {
+      "id": "c-8",
+      "startSec": 9.974,
+      "endSec": 11.055,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "रही",
+          "startSec": 9.974,
+          "endSec": 10.248
+        },
+        {
+          "text": "है",
+          "startSec": 10.248,
+          "endSec": 10.402
+        },
+        {
+          "text": "और",
+          "startSec": 10.402,
+          "endSec": 10.746
+        },
+        {
+          "text": "मेरे",
+          "startSec": 10.746,
+          "endSec": 11.055
+        }
+      ]
+    },
+    {
+      "id": "c-9",
+      "startSec": 11.055,
+      "endSec": 12.247,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "फोन",
+          "startSec": 11.055,
+          "endSec": 11.329
+        },
+        {
+          "text": "की",
+          "startSec": 11.329,
+          "endSec": 11.484
+        },
+        {
+          "text": "बैटरी",
+          "startSec": 11.484,
+          "endSec": 12.002
+        },
+        {
+          "text": "भी",
+          "startSec": 12.002,
+          "endSec": 12.247
+        }
+      ]
+    },
+    {
+      "id": "c-10",
+      "startSec": 12.247,
+      "endSec": 13.545,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "फ्रीज",
+          "startSec": 12.247,
+          "endSec": 12.676
+        },
+        {
+          "text": "हो",
+          "startSec": 12.676,
+          "endSec": 12.831
+        },
+        {
+          "text": "चुकी",
+          "startSec": 12.831,
+          "endSec": 13.14
+        },
+        {
+          "text": "है।",
+          "startSec": 13.14,
+          "endSec": 13.545
+        }
+      ]
+    },
+    {
+      "id": "c-11",
+      "startSec": 13.83,
+      "endSec": 15.103,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "कमरे",
+          "startSec": 13.83,
+          "endSec": 14.23
+        },
+        {
+          "text": "के",
+          "startSec": 14.23,
+          "endSec": 14.388
+        },
+        {
+          "text": "दरवाजे",
+          "startSec": 14.388,
+          "endSec": 14.945
+        },
+        {
+          "text": "की",
+          "startSec": 14.945,
+          "endSec": 15.103
+        }
+      ]
+    },
+    {
+      "id": "c-12",
+      "startSec": 15.103,
+      "endSec": 16.53,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "कुंडी",
+          "startSec": 15.103,
+          "endSec": 15.619
+        },
+        {
+          "text": "बाहर",
+          "startSec": 15.619,
+          "endSec": 16.019
+        },
+        {
+          "text": "से",
+          "startSec": 16.019,
+          "endSec": 16.177
+        },
+        {
+          "text": "जाम",
+          "startSec": 16.177,
+          "endSec": 16.53
+        }
+      ]
+    },
+    {
+      "id": "c-13",
+      "startSec": 16.53,
+      "endSec": 18.052,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "है",
+          "startSec": 16.53,
+          "endSec": 16.688
+        },
+        {
+          "text": "और",
+          "startSec": 16.688,
+          "endSec": 17.05
+        },
+        {
+          "text": "इस",
+          "startSec": 17.05,
+          "endSec": 17.458
+        },
+        {
+          "text": "सन्नाटे",
+          "startSec": 17.458,
+          "endSec": 18.052
+        }
+      ]
+    },
+    {
+      "id": "c-14",
+      "startSec": 18.052,
+      "endSec": 19.67,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "में",
+          "startSec": 18.052,
+          "endSec": 18.246
+        },
+        {
+          "text": "सिवाय",
+          "startSec": 18.246,
+          "endSec": 18.967
+        },
+        {
+          "text": "मेरी",
+          "startSec": 18.967,
+          "endSec": 19.282
+        },
+        {
+          "text": "सांसों",
+          "startSec": 19.282,
+          "endSec": 19.67
+        }
+      ]
+    },
+    {
+      "id": "c-15",
+      "startSec": 19.67,
+      "endSec": 21.555,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "के",
+          "startSec": 19.67,
+          "endSec": 19.828
+        },
+        {
+          "text": "कुछ",
+          "startSec": 19.828,
+          "endSec": 20.106
+        },
+        {
+          "text": "नहीं",
+          "startSec": 20.106,
+          "endSec": 20.707
+        },
+        {
+          "text": "गूंज",
+          "startSec": 20.707,
+          "endSec": 21.022
+        },
+        {
+          "text": "रहा।",
+          "startSec": 21.022,
+          "endSec": 21.555
+        }
+      ]
+    },
+    {
+      "id": "c-16",
+      "startSec": 21.84,
+      "endSec": 23.564,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "रखे",
+          "startSec": 21.84,
+          "endSec": 22.138
+        },
+        {
+          "text": "पुराने",
+          "startSec": 22.138,
+          "endSec": 22.838
+        },
+        {
+          "text": "गैस",
+          "startSec": 22.838,
+          "endSec": 23.136
+        },
+        {
+          "text": "हीटर",
+          "startSec": 23.136,
+          "endSec": 23.564
+        }
+      ]
+    },
+    {
+      "id": "c-17",
+      "startSec": 23.564,
+      "endSec": 25.067,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "की",
+          "startSec": 23.564,
+          "endSec": 23.732
+        },
+        {
+          "text": "नीली",
+          "startSec": 23.732,
+          "endSec": 24.069
+        },
+        {
+          "text": "लपटें",
+          "startSec": 24.069,
+          "endSec": 24.625
+        },
+        {
+          "text": "मेरी",
+          "startSec": 24.625,
+          "endSec": 25.067
+        }
+      ]
+    },
+    {
+      "id": "c-18",
+      "startSec": 25.067,
+      "endSec": 26.655,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "आंखों",
+          "startSec": 25.067,
+          "endSec": 25.443
+        },
+        {
+          "text": "के",
+          "startSec": 25.443,
+          "endSec": 25.686
+        },
+        {
+          "text": "सामने",
+          "startSec": 25.686,
+          "endSec": 26.153
+        },
+        {
+          "text": "अजीब",
+          "startSec": 26.153,
+          "endSec": 26.655
+        }
+      ]
+    },
+    {
+      "id": "c-19",
+      "startSec": 26.655,
+      "endSec": 28.815,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "से",
+          "startSec": 26.655,
+          "endSec": 27.123
+        },
+        {
+          "text": "दायरे",
+          "startSec": 27.123,
+          "endSec": 27.59
+        },
+        {
+          "text": "बना",
+          "startSec": 27.59,
+          "endSec": 28.038
+        },
+        {
+          "text": "रही",
+          "startSec": 28.038,
+          "endSec": 28.336
+        },
+        {
+          "text": "हैं।",
+          "startSec": 28.336,
+          "endSec": 28.815
+        }
+      ]
+    },
+    {
+      "id": "c-20",
+      "startSec": 29.1,
+      "endSec": 31.115,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "दिमाग",
+          "startSec": 29.1,
+          "endSec": 29.624
+        },
+        {
+          "text": "सुन्न",
+          "startSec": 29.624,
+          "endSec": 30.402
+        },
+        {
+          "text": "पड़ता",
+          "startSec": 30.402,
+          "endSec": 30.926
+        },
+        {
+          "text": "जा",
+          "startSec": 30.926,
+          "endSec": 31.115
+        }
+      ]
+    },
+    {
+      "id": "c-21",
+      "startSec": 31.115,
+      "endSec": 32.503,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "रहा",
+          "startSec": 31.115,
+          "endSec": 31.45
+        },
+        {
+          "text": "है",
+          "startSec": 31.45,
+          "endSec": 31.639
+        },
+        {
+          "text": "और",
+          "startSec": 31.639,
+          "endSec": 32.02
+        },
+        {
+          "text": "सीने",
+          "startSec": 32.02,
+          "endSec": 32.503,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-22",
+      "startSec": 32.503,
+      "endSec": 33.993,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "की",
+          "startSec": 32.503,
+          "endSec": 32.692
+        },
+        {
+          "text": "तेज",
+          "startSec": 32.692,
+          "endSec": 33.027
+        },
+        {
+          "text": "जलन",
+          "startSec": 33.027,
+          "endSec": 33.658
+        },
+        {
+          "text": "बता",
+          "startSec": 33.658,
+          "endSec": 33.993
+        }
+      ]
+    },
+    {
+      "id": "c-23",
+      "startSec": 33.993,
+      "endSec": 35.102,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "रही",
+          "startSec": 33.993,
+          "endSec": 34.327
+        },
+        {
+          "text": "है",
+          "startSec": 34.327,
+          "endSec": 34.517
+        },
+        {
+          "text": "कि",
+          "startSec": 34.517,
+          "endSec": 34.706
+        },
+        {
+          "text": "यह",
+          "startSec": 34.706,
+          "endSec": 35.102
+        }
+      ]
+    },
+    {
+      "id": "c-24",
+      "startSec": 35.102,
+      "endSec": 37.56,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "समय",
+          "startSec": 35.102,
+          "endSec": 35.763
+        },
+        {
+          "text": "का",
+          "startSec": 35.763,
+          "endSec": 35.952
+        },
+        {
+          "text": "चक्र",
+          "startSec": 35.952,
+          "endSec": 36.432
+        },
+        {
+          "text": "नहीं",
+          "startSec": 36.432,
+          "endSec": 36.81
+        },
+        {
+          "text": "है।",
+          "startSec": 36.81,
+          "endSec": 37.305
+        }
+      ]
+    },
+    {
+      "id": "c-25",
+      "startSec": 37.56,
+      "endSec": 39.978,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "हीटर",
+          "startSec": 37.56,
+          "endSec": 38.079
+        },
+        {
+          "text": "से",
+          "startSec": 38.079,
+          "endSec": 38.284
+        },
+        {
+          "text": "रिसती",
+          "startSec": 38.284,
+          "endSec": 38.925
+        },
+        {
+          "text": "जहरीली",
+          "startSec": 38.925,
+          "endSec": 39.978,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-26",
+      "startSec": 39.978,
+      "endSec": 42.407,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "गैस",
+          "startSec": 39.978,
+          "endSec": 40.34
+        },
+        {
+          "text": "धीरे-धीरे",
+          "startSec": 40.34,
+          "endSec": 41.158
+        },
+        {
+          "text": "मेरे",
+          "startSec": 41.158,
+          "endSec": 41.567
+        },
+        {
+          "text": "फेफड़ों",
+          "startSec": 41.567,
+          "endSec": 42.407,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-27",
+      "startSec": 42.407,
+      "endSec": 43.892,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "को",
+          "startSec": 42.407,
+          "endSec": 42.612
+        },
+        {
+          "text": "पूरी",
+          "startSec": 42.612,
+          "endSec": 43.021
+        },
+        {
+          "text": "तरह",
+          "startSec": 43.021,
+          "endSec": 43.493
+        },
+        {
+          "text": "से",
+          "startSec": 43.493,
+          "endSec": 43.892
+        }
+      ]
+    },
+    {
+      "id": "c-28",
+      "startSec": 43.892,
+      "endSec": 45.915,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "जाम",
+          "startSec": 43.892,
+          "endSec": 44.254
+        },
+        {
+          "text": "कर",
+          "startSec": 44.254,
+          "endSec": 44.748
+        },
+        {
+          "text": "रही",
+          "startSec": 44.748,
+          "endSec": 45.11
+        },
+        {
+          "text": "है।",
+          "startSec": 45.11,
+          "endSec": 45.645
+        }
+      ]
+    },
+    {
+      "id": "c-29",
+      "startSec": 45.915,
+      "endSec": 46.918,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "घड़ी",
+          "startSec": 45.915,
+          "endSec": 46.211
+        },
+        {
+          "text": "की",
+          "startSec": 46.211,
+          "endSec": 46.359
+        },
+        {
+          "text": "ये",
+          "startSec": 46.359,
+          "endSec": 46.508
+        },
+        {
+          "text": "उल्टी",
+          "startSec": 46.508,
+          "endSec": 46.918,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-30",
+      "startSec": 46.918,
+      "endSec": 48.536,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "सुइयां",
+          "startSec": 46.918,
+          "endSec": 47.362
+        },
+        {
+          "text": "मेरी",
+          "startSec": 47.362,
+          "endSec": 47.779
+        },
+        {
+          "text": "जिंदगी",
+          "startSec": 47.779,
+          "endSec": 48.388
+        },
+        {
+          "text": "के",
+          "startSec": 48.388,
+          "endSec": 48.536
+        }
+      ]
+    },
+    {
+      "id": "c-31",
+      "startSec": 48.536,
+      "endSec": 49.997,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "आखिरी",
+          "startSec": 48.536,
+          "endSec": 48.947
+        },
+        {
+          "text": "कुछ",
+          "startSec": 48.947,
+          "endSec": 49.314
+        },
+        {
+          "text": "मिनटों",
+          "startSec": 49.314,
+          "endSec": 49.848
+        },
+        {
+          "text": "का",
+          "startSec": 49.848,
+          "endSec": 49.997
+        }
+      ]
+    },
+    {
+      "id": "c-32",
+      "startSec": 49.997,
+      "endSec": 51.615,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "सटीक",
+          "startSec": 49.997,
+          "endSec": 50.373
+        },
+        {
+          "text": "हिसाब",
+          "startSec": 50.373,
+          "endSec": 50.783
+        },
+        {
+          "text": "दे",
+          "startSec": 50.783,
+          "endSec": 50.931
+        },
+        {
+          "text": "रही",
+          "startSec": 50.931,
+          "endSec": 51.193
+        },
+        {
+          "text": "हैं।",
+          "startSec": 51.193,
+          "endSec": 51.615,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-33",
+      "startSec": 52.035,
+      "endSec": 53.124,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "अब",
+          "startSec": 52.035,
+          "endSec": 52.217
+        },
+        {
+          "text": "आप",
+          "startSec": 52.217,
+          "endSec": 52.399
+        },
+        {
+          "text": "बताइए—",
+          "startSec": 52.399,
+          "endSec": 53.124,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-34",
+      "startSec": 53.124,
+      "endSec": 54.351,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "क्या",
+          "startSec": 53.124,
+          "endSec": 53.36
+        },
+        {
+          "text": "इस",
+          "startSec": 53.36,
+          "endSec": 53.632
+        },
+        {
+          "text": "दमघोंट",
+          "startSec": 53.632,
+          "endSec": 54.05
+        },
+        {
+          "text": "कमरे",
+          "startSec": 54.05,
+          "endSec": 54.351,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-35",
+      "startSec": 54.351,
+      "endSec": 55.511,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "में",
+          "startSec": 54.351,
+          "endSec": 54.571
+        },
+        {
+          "text": "खुद",
+          "startSec": 54.571,
+          "endSec": 54.78
+        },
+        {
+          "text": "को",
+          "startSec": 54.78,
+          "endSec": 55.018
+        },
+        {
+          "text": "बचाने",
+          "startSec": 55.018,
+          "endSec": 55.511,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-36",
+      "startSec": 55.511,
+      "endSec": 56.715,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "के",
+          "startSec": 55.511,
+          "endSec": 55.629
+        },
+        {
+          "text": "लिए",
+          "startSec": 55.629,
+          "endSec": 55.838
+        },
+        {
+          "text": "मुझे",
+          "startSec": 55.838,
+          "endSec": 56.075
+        },
+        {
+          "text": "खिड़की",
+          "startSec": 56.075,
+          "endSec": 56.715,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-37",
+      "startSec": 56.715,
+      "endSec": 57.795,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "तोड़",
+          "startSec": 56.715,
+          "endSec": 57.131
+        },
+        {
+          "text": "देनी",
+          "startSec": 57.131,
+          "endSec": 57.368
+        },
+        {
+          "text": "चाहिए?",
+          "startSec": 57.368,
+          "endSec": 57.795,
+          "emphasis": "crimson"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 3.396,
+      "mode": "train3ACWindow",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "HOOK",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 3.396,
+      "endSec": 6.793,
+      "mode": "trainBerthDialogue",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "HOOK",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 6.793,
+      "endSec": 10.189,
+      "mode": "train3ACWindow",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "HOOK",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 10.189,
+      "endSec": 13.586,
+      "mode": "trainBerthDialogue",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "SUSPENSE",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 13.586,
+      "endSec": 16.982,
+      "mode": "train3ACWindow",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "SUSPENSE",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 16.982,
+      "endSec": 20.379,
+      "mode": "trainBerthDialogue",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "DREAD",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 20.379,
+      "endSec": 23.775,
+      "mode": "train3ACWindow",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "DREAD",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 23.775,
+      "endSec": 27.172,
+      "mode": "trainBerthDialogue",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "TENSION",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 27.172,
+      "endSec": 30.568,
+      "mode": "train3ACWindow",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "TENSION",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 30.568,
+      "endSec": 33.965,
+      "mode": "trainBerthDialogue",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.8,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "REALIZATION",
+      "hudTone": "crimson",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "shocked",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 33.965,
+      "endSec": 37.361,
+      "mode": "train3ACWindow",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.8,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "REALIZATION",
+      "hudTone": "crimson",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "shocked",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 37.361,
+      "endSec": 40.758,
+      "mode": "trainBerthDialogue",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "PANIC",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 40.758,
+      "endSec": 44.154,
+      "mode": "train3ACWindow",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "PANIC",
+      "hudTone": "warning",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 44.154,
+      "endSec": 47.551,
+      "mode": "trainBerthDialogue",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.8,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "TWIST",
+      "hudTone": "crimson",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "shocked",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 47.551,
+      "endSec": 50.947,
+      "mode": "train3ACWindow",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.8,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "TWIST",
+      "hudTone": "crimson",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "shocked",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 50.947,
+      "endSec": 54.344,
+      "mode": "trainBerthDialogue",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.8,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "MORAL OUTRO",
+      "hudTone": "crimson",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "shocked",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 54.344,
+      "endSec": 57.74,
+      "mode": "train3ACWindow",
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.8,
+      "hudTime": "LATE NIGHT",
+      "hudLocation": "TRAIN",
+      "hudAlert": "MORAL OUTRO",
+      "hudTone": "crimson",
+      "agents": [
+        {
+          "character": "traveler",
+          "x": 350,
+          "y": 1120,
+          "expression": "shocked",
+          "pose": "idle"
+        }
+      ]
+    }
+  ]
+}

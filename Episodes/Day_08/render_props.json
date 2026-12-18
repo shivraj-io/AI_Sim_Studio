@@ -1,0 +1,1560 @@
+{
+  "durationSec": 56.495,
+  "episodeLabel": "DAY 08",
+  "audioFile": "audio/day08_mixed.wav",
+  "captions": [
+    {
+      "id": "c-1",
+      "startSec": 0.0,
+      "endSec": 0.858,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "Raat",
+          "startSec": 0.0,
+          "endSec": 0.217
+        },
+        {
+          "text": "ke",
+          "startSec": 0.217,
+          "endSec": 0.339
+        },
+        {
+          "text": "do",
+          "startSec": 0.339,
+          "endSec": 0.461
+        },
+        {
+          "text": "baje",
+          "startSec": 0.461,
+          "endSec": 0.858
+        }
+      ]
+    },
+    {
+      "id": "c-2",
+      "startSec": 0.858,
+      "endSec": 2.244,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "hain",
+          "startSec": 0.858,
+          "endSec": 1.009
+        },
+        {
+          "text": "aur",
+          "startSec": 1.009,
+          "endSec": 1.197
+        },
+        {
+          "text": "khaali",
+          "startSec": 1.197,
+          "endSec": 1.787
+        },
+        {
+          "text": "coaching",
+          "startSec": 1.787,
+          "endSec": 2.244
+        }
+      ]
+    },
+    {
+      "id": "c-3",
+      "startSec": 2.244,
+      "endSec": 3.771,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "classroom",
+          "startSec": 2.244,
+          "endSec": 2.8
+        },
+        {
+          "text": "mein",
+          "startSec": 2.8,
+          "endSec": 2.95
+        },
+        {
+          "text": "inverter",
+          "startSec": 2.95,
+          "endSec": 3.649
+        },
+        {
+          "text": "ki",
+          "startSec": 3.649,
+          "endSec": 3.771
+        }
+      ]
+    },
+    {
+      "id": "c-4",
+      "startSec": 3.771,
+      "endSec": 5.415,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "hari",
+          "startSec": 3.771,
+          "endSec": 3.988
+        },
+        {
+          "text": "batti",
+          "startSec": 3.988,
+          "endSec": 4.327
+        },
+        {
+          "text": "timtima",
+          "startSec": 4.327,
+          "endSec": 4.878
+        },
+        {
+          "text": "rahi",
+          "startSec": 4.878,
+          "endSec": 5.095
+        },
+        {
+          "text": "hai.",
+          "startSec": 5.095,
+          "endSec": 5.415
+        }
+      ]
+    },
+    {
+      "id": "c-5",
+      "startSec": 5.955,
+      "endSec": 7.52,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "Screen",
+          "startSec": 5.955,
+          "endSec": 6.39
+        },
+        {
+          "text": "par",
+          "startSec": 6.39,
+          "endSec": 6.567
+        },
+        {
+          "text": "mere",
+          "startSec": 6.567,
+          "endSec": 7.112
+        },
+        {
+          "text": "lecture",
+          "startSec": 7.112,
+          "endSec": 7.52
+        }
+      ]
+    },
+    {
+      "id": "c-6",
+      "startSec": 7.52,
+      "endSec": 8.31,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "ka",
+          "startSec": 7.52,
+          "endSec": 7.636
+        },
+        {
+          "text": "live",
+          "startSec": 7.636,
+          "endSec": 7.928
+        },
+        {
+          "text": "feed",
+          "startSec": 7.928,
+          "endSec": 8.132
+        },
+        {
+          "text": "chal",
+          "startSec": 8.132,
+          "endSec": 8.31
+        }
+      ]
+    },
+    {
+      "id": "c-7",
+      "startSec": 8.31,
+      "endSec": 8.931,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "raha",
+          "startSec": 8.31,
+          "endSec": 8.514
+        },
+        {
+          "text": "hai,",
+          "startSec": 8.514,
+          "endSec": 8.931
+        }
+      ]
+    },
+    {
+      "id": "c-8",
+      "startSec": 8.931,
+      "endSec": 10.17,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "lekin",
+          "startSec": 8.931,
+          "endSec": 9.25
+        },
+        {
+          "text": "mere",
+          "startSec": 9.25,
+          "endSec": 9.481
+        },
+        {
+          "text": "haath",
+          "startSec": 9.481,
+          "endSec": 9.94
+        },
+        {
+          "text": "poori",
+          "startSec": 9.94,
+          "endSec": 10.17
+        }
+      ]
+    },
+    {
+      "id": "c-9",
+      "startSec": 10.17,
+      "endSec": 11.265,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "tarah",
+          "startSec": 10.17,
+          "endSec": 10.436
+        },
+        {
+          "text": "khaali",
+          "startSec": 10.436,
+          "endSec": 10.667
+        },
+        {
+          "text": "hain.",
+          "startSec": 10.667,
+          "endSec": 10.995
+        }
+      ]
+    },
+    {
+      "id": "c-10",
+      "startSec": 11.265,
+      "endSec": 12.202,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "Gaur",
+          "startSec": 11.265,
+          "endSec": 11.476
+        },
+        {
+          "text": "karne",
+          "startSec": 11.476,
+          "endSec": 11.78
+        },
+        {
+          "text": "par",
+          "startSec": 11.78,
+          "endSec": 11.963
+        },
+        {
+          "text": "dikha",
+          "startSec": 11.963,
+          "endSec": 12.202
+        }
+      ]
+    },
+    {
+      "id": "c-11",
+      "startSec": 12.202,
+      "endSec": 13.742,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "ki",
+          "startSec": 12.202,
+          "endSec": 12.697
+        },
+        {
+          "text": "yeh",
+          "startSec": 12.697,
+          "endSec": 12.881
+        },
+        {
+          "text": "live",
+          "startSec": 12.881,
+          "endSec": 13.184
+        },
+        {
+          "text": "nahi,",
+          "startSec": 13.184,
+          "endSec": 13.742
+        }
+      ]
+    },
+    {
+      "id": "c-12",
+      "startSec": 13.742,
+      "endSec": 14.88,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "balki",
+          "startSec": 13.742,
+          "endSec": 14.073
+        },
+        {
+          "text": "mere",
+          "startSec": 14.073,
+          "endSec": 14.312
+        },
+        {
+          "text": "hi",
+          "startSec": 14.312,
+          "endSec": 14.431
+        },
+        {
+          "text": "puraane",
+          "startSec": 14.431,
+          "endSec": 14.88
+        }
+      ]
+    },
+    {
+      "id": "c-13",
+      "startSec": 14.88,
+      "endSec": 16.111,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "recorded",
+          "startSec": 14.88,
+          "endSec": 15.45
+        },
+        {
+          "text": "video",
+          "startSec": 15.45,
+          "endSec": 15.808
+        },
+        {
+          "text": "ka",
+          "startSec": 15.808,
+          "endSec": 15.927
+        },
+        {
+          "text": "ek",
+          "startSec": 15.927,
+          "endSec": 16.111
+        }
+      ]
+    },
+    {
+      "id": "c-14",
+      "startSec": 16.111,
+      "endSec": 16.965,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "loop",
+          "startSec": 16.111,
+          "endSec": 16.323
+        },
+        {
+          "text": "hai.",
+          "startSec": 16.323,
+          "endSec": 16.71
+        }
+      ]
+    },
+    {
+      "id": "c-15",
+      "startSec": 16.965,
+      "endSec": 18.112,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "Main",
+          "startSec": 16.965,
+          "endSec": 17.135
+        },
+        {
+          "text": "baahar",
+          "startSec": 17.135,
+          "endSec": 17.485
+        },
+        {
+          "text": "nikalne",
+          "startSec": 17.485,
+          "endSec": 17.974
+        },
+        {
+          "text": "ko",
+          "startSec": 17.974,
+          "endSec": 18.112
+        }
+      ]
+    },
+    {
+      "id": "c-16",
+      "startSec": 18.112,
+      "endSec": 19.588,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "bhaaga,",
+          "startSec": 18.112,
+          "endSec": 18.462
+        },
+        {
+          "text": "par",
+          "startSec": 18.462,
+          "endSec": 18.675
+        },
+        {
+          "text": "mukhya",
+          "startSec": 18.675,
+          "endSec": 19.312
+        },
+        {
+          "text": "lohe",
+          "startSec": 19.312,
+          "endSec": 19.588
+        }
+      ]
+    },
+    {
+      "id": "c-17",
+      "startSec": 19.588,
+      "endSec": 21.8,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "ka",
+          "startSec": 19.588,
+          "endSec": 19.726
+        },
+        {
+          "text": "darwaza",
+          "startSec": 19.726,
+          "endSec": 20.215
+        },
+        {
+          "text": "electronically",
+          "startSec": 20.215,
+          "endSec": 21.556
+        },
+        {
+          "text": "lock",
+          "startSec": 21.556,
+          "endSec": 21.8
+        }
+      ]
+    },
+    {
+      "id": "c-18",
+      "startSec": 21.8,
+      "endSec": 23.085,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "ho",
+          "startSec": 21.8,
+          "endSec": 21.938
+        },
+        {
+          "text": "chuka",
+          "startSec": 21.938,
+          "endSec": 22.484
+        },
+        {
+          "text": "tha.",
+          "startSec": 22.484,
+          "endSec": 22.845
+        }
+      ]
+    },
+    {
+      "id": "c-19",
+      "startSec": 23.085,
+      "endSec": 24.934,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "Smart",
+          "startSec": 23.085,
+          "endSec": 23.874
+        },
+        {
+          "text": "board",
+          "startSec": 23.874,
+          "endSec": 24.376
+        },
+        {
+          "text": "par",
+          "startSec": 24.376,
+          "endSec": 24.655
+        },
+        {
+          "text": "ek",
+          "startSec": 24.655,
+          "endSec": 24.934
+        }
+      ]
+    },
+    {
+      "id": "c-20",
+      "startSec": 24.934,
+      "endSec": 26.716,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "laal",
+          "startSec": 24.934,
+          "endSec": 25.255
+        },
+        {
+          "text": "chetawani",
+          "startSec": 25.255,
+          "endSec": 25.939
+        },
+        {
+          "text": "chamki",
+          "startSec": 25.939,
+          "endSec": 26.534
+        },
+        {
+          "text": "ki",
+          "startSec": 26.534,
+          "endSec": 26.716
+        }
+      ]
+    },
+    {
+      "id": "c-21",
+      "startSec": 26.716,
+      "endSec": 29.06,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "classroom",
+          "startSec": 26.716,
+          "endSec": 27.659
+        },
+        {
+          "text": "mein",
+          "startSec": 27.659,
+          "endSec": 27.882
+        },
+        {
+          "text": "ek",
+          "startSec": 27.882,
+          "endSec": 28.161
+        },
+        {
+          "text": "anaadhikrit",
+          "startSec": 28.161,
+          "endSec": 29.06,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-22",
+      "startSec": 29.06,
+      "endSec": 31.335,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "vyakti",
+          "startSec": 29.06,
+          "endSec": 29.848
+        },
+        {
+          "text": "maujood",
+          "startSec": 29.848,
+          "endSec": 30.351
+        },
+        {
+          "text": "hai.",
+          "startSec": 30.351,
+          "endSec": 31.08
+        }
+      ]
+    },
+    {
+      "id": "c-23",
+      "startSec": 31.335,
+      "endSec": 34.195,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "Darwaze",
+          "startSec": 31.335,
+          "endSec": 32.553
+        },
+        {
+          "text": "ke",
+          "startSec": 32.553,
+          "endSec": 32.897
+        },
+        {
+          "text": "sensor",
+          "startSec": 32.897,
+          "endSec": 33.851
+        },
+        {
+          "text": "ne",
+          "startSec": 33.851,
+          "endSec": 34.195
+        }
+      ]
+    },
+    {
+      "id": "c-24",
+      "startSec": 34.195,
+      "endSec": 37.605,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "mera",
+          "startSec": 34.195,
+          "endSec": 34.883
+        },
+        {
+          "text": "chehra",
+          "startSec": 34.883,
+          "endSec": 35.837
+        },
+        {
+          "text": "scan",
+          "startSec": 35.837,
+          "endSec": 37.075
+        },
+        {
+          "text": "kar",
+          "startSec": 37.075,
+          "endSec": 37.605
+        }
+      ]
+    },
+    {
+      "id": "c-25",
+      "startSec": 37.605,
+      "endSec": 40.42,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "mujhe",
+          "startSec": 37.605,
+          "endSec": 38.293
+        },
+        {
+          "text": "hi",
+          "startSec": 38.293,
+          "endSec": 38.937
+        },
+        {
+          "text": "mere",
+          "startSec": 38.937,
+          "endSec": 39.626
+        },
+        {
+          "text": "AI",
+          "startSec": 39.626,
+          "endSec": 40.42,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-26",
+      "startSec": 40.42,
+      "endSec": 43.661,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "avatar",
+          "startSec": 40.42,
+          "endSec": 41.559
+        },
+        {
+          "text": "ka",
+          "startSec": 41.559,
+          "endSec": 41.903
+        },
+        {
+          "text": "chor",
+          "startSec": 41.903,
+          "endSec": 42.617
+        },
+        {
+          "text": "ghoshit",
+          "startSec": 42.617,
+          "endSec": 43.661,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-27",
+      "startSec": 43.661,
+      "endSec": 45.66,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "kar",
+          "startSec": 43.661,
+          "endSec": 44.19
+        },
+        {
+          "text": "diya.",
+          "startSec": 44.19,
+          "endSec": 45.435,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-28",
+      "startSec": 45.66,
+      "endSec": 45.823,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "Management",
+          "startSec": 45.66,
+          "endSec": 45.74
+        },
+        {
+          "text": "ne",
+          "startSec": 45.727,
+          "endSec": 45.807
+        },
+        {
+          "text": "munafa",
+          "startSec": 45.742,
+          "endSec": 45.822
+        },
+        {
+          "text": "kamaane",
+          "startSec": 45.784,
+          "endSec": 45.864,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-29",
+      "startSec": 45.823,
+      "endSec": 45.923,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "ke",
+          "startSec": 45.823,
+          "endSec": 45.903
+        },
+        {
+          "text": "liye",
+          "startSec": 45.837,
+          "endSec": 45.917
+        },
+        {
+          "text": "meri",
+          "startSec": 45.862,
+          "endSec": 45.942
+        },
+        {
+          "text": "jagah",
+          "startSec": 45.891,
+          "endSec": 45.971
+        }
+      ]
+    },
+    {
+      "id": "c-30",
+      "startSec": 45.923,
+      "endSec": 46.087,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "ek",
+          "startSec": 45.923,
+          "endSec": 46.003
+        },
+        {
+          "text": "artificial",
+          "startSec": 45.945,
+          "endSec": 46.034
+        },
+        {
+          "text": "clone",
+          "startSec": 46.034,
+          "endSec": 46.114,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "ko",
+          "startSec": 46.073,
+          "endSec": 46.153
+        }
+      ]
+    },
+    {
+      "id": "c-31",
+      "startSec": 46.087,
+      "endSec": 46.53,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "hamesha",
+          "startSec": 46.087,
+          "endSec": 46.167
+        },
+        {
+          "text": "ko",
+          "startSec": 46.126,
+          "endSec": 46.206
+        },
+        {
+          "text": "zinda",
+          "startSec": 46.141,
+          "endSec": 46.221
+        },
+        {
+          "text": "kar",
+          "startSec": 46.172,
+          "endSec": 46.252
+        },
+        {
+          "text": "diya.",
+          "startSec": 46.194,
+          "endSec": 46.274,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-32",
+      "startSec": 46.53,
+      "endSec": 48.166,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "Ab",
+          "startSec": 46.53,
+          "endSec": 46.837
+        },
+        {
+          "text": "aap",
+          "startSec": 46.837,
+          "endSec": 47.144
+        },
+        {
+          "text": "bataiye—",
+          "startSec": 47.144,
+          "endSec": 48.166,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-33",
+      "startSec": 48.166,
+      "endSec": 49.976,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "yadi",
+          "startSec": 48.166,
+          "endSec": 48.519
+        },
+        {
+          "text": "system",
+          "startSec": 48.519,
+          "endSec": 49.225
+        },
+        {
+          "text": "hi",
+          "startSec": 49.225,
+          "endSec": 49.424
+        },
+        {
+          "text": "insaan",
+          "startSec": 49.424,
+          "endSec": 49.976,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-34",
+      "startSec": 49.976,
+      "endSec": 51.646,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "ko",
+          "startSec": 49.976,
+          "endSec": 50.176
+        },
+        {
+          "text": "uski",
+          "startSec": 50.176,
+          "endSec": 50.682
+        },
+        {
+          "text": "pehchaan",
+          "startSec": 50.682,
+          "endSec": 51.447
+        },
+        {
+          "text": "se",
+          "startSec": 51.447,
+          "endSec": 51.646
+        }
+      ]
+    },
+    {
+      "id": "c-35",
+      "startSec": 51.646,
+      "endSec": 53.4,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "bedakhal",
+          "startSec": 51.646,
+          "endSec": 52.381
+        },
+        {
+          "text": "kar",
+          "startSec": 52.381,
+          "endSec": 52.688
+        },
+        {
+          "text": "de,",
+          "startSec": 52.688,
+          "endSec": 53.4
+        }
+      ]
+    },
+    {
+      "id": "c-36",
+      "startSec": 53.4,
+      "endSec": 55.401,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "to",
+          "startSec": 53.4,
+          "endSec": 53.599
+        },
+        {
+          "text": "asli",
+          "startSec": 53.599,
+          "endSec": 54.106
+        },
+        {
+          "text": "maalik",
+          "startSec": 54.106,
+          "endSec": 54.748
+        },
+        {
+          "text": "kaun",
+          "startSec": 54.748,
+          "endSec": 55.401
+        }
+      ]
+    },
+    {
+      "id": "c-37",
+      "startSec": 55.401,
+      "endSec": 56.475,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "kehlaata",
+          "startSec": 55.401,
+          "endSec": 56.107
+        },
+        {
+          "text": "hai?",
+          "startSec": 56.107,
+          "endSec": 56.475
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 3.323,
+      "mode": "storyScene",
+      "backdrop": "classroom",
+      "focalProp": "wallClock",
+      "lightingMood": "inverterGreen",
+      "propLabel": "BATTERY 02 AM",
+      "screenHeadline": "MIDNIGHT SHIFT",
+      "screenSubtext": "POWER OUTAGE IN CLASSROOM",
+      "clockReverse": false,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "02:00",
+      "hudLocation": "ROOM 402",
+      "hudAlert": "STABLE",
+      "hudTone": "normal",
+      "snapZoomOnStart": false,
+      "rainActive": true,
+      "fogIntensity": 0.06,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "neutral",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 3.323,
+      "endSec": 6.646,
+      "mode": "storyScene",
+      "backdrop": "classroom",
+      "focalProp": "smartBoard",
+      "lightingMood": "tubeFlicker",
+      "propLabel": "LIVE LECTURE",
+      "screenHeadline": "PYTHON BASICS",
+      "screenSubtext": "STREAMING ACTIVE ON BOARD",
+      "clockReverse": false,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "02:03",
+      "hudLocation": "ROOM 402",
+      "hudAlert": "STREAM ON",
+      "hudTone": "normal",
+      "snapZoomOnStart": false,
+      "rainActive": true,
+      "fogIntensity": 0.06,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "tense",
+          "pose": "holdPhoneEar"
+        }
+      ]
+    },
+    {
+      "startSec": 6.646,
+      "endSec": 9.97,
+      "mode": "storyScene",
+      "backdrop": "classroom",
+      "focalProp": "laptopFeed",
+      "lightingMood": "coldBlue",
+      "propLabel": "LOOP DETECTED",
+      "screenHeadline": "PLAYBACK 0X",
+      "screenSubtext": "VIDEO IS A RECORDED LOOP",
+      "clockReverse": true,
+      "glitchActive": true,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "02:07",
+      "hudLocation": "ROOM 402",
+      "hudAlert": "LOOP ACTIVE",
+      "hudTone": "normal",
+      "snapZoomOnStart": false,
+      "rainActive": false,
+      "fogIntensity": 0.06,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": -1,
+          "expression": "shocked",
+          "pose": "tapPhone"
+        }
+      ]
+    },
+    {
+      "startSec": 9.97,
+      "endSec": 13.293,
+      "mode": "storyScene",
+      "backdrop": "corridor",
+      "focalProp": "biometricDoor",
+      "lightingMood": "tungsten",
+      "propLabel": "DOOR LOCKED",
+      "screenHeadline": "EXIT SEALED",
+      "screenSubtext": "ELECTRONIC LOCK ENGAGED",
+      "clockReverse": false,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "02:11",
+      "hudLocation": "EXIT 01",
+      "hudAlert": "LOCKED",
+      "hudTone": "normal",
+      "snapZoomOnStart": false,
+      "rainActive": true,
+      "fogIntensity": 0.06,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "panicked",
+          "pose": "reachButton"
+        }
+      ]
+    },
+    {
+      "startSec": 13.293,
+      "endSec": 16.616,
+      "mode": "storyScene",
+      "backdrop": "classroom",
+      "focalProp": "smartBoard",
+      "lightingMood": "crimsonAlert",
+      "propLabel": "INTRUDER ALERT",
+      "screenHeadline": "UNKNOWN USER",
+      "screenSubtext": "UNAUTHORIZED PERSON PRESENT",
+      "clockReverse": false,
+      "glitchActive": true,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.12,
+      "crimsonIntensity": 0.85,
+      "hudTime": "02:15",
+      "hudLocation": "ROOM 402",
+      "hudAlert": "WARNING",
+      "hudTone": "crimson",
+      "snapZoomOnStart": true,
+      "rainActive": true,
+      "fogIntensity": 0.16,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "panicked",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 16.616,
+      "endSec": 19.939,
+      "mode": "storyScene",
+      "backdrop": "classroom",
+      "focalProp": "biometricDoor",
+      "lightingMood": "crimsonAlert",
+      "propLabel": "FACE SCAN FAIL",
+      "screenHeadline": "IMPOSTER DETECTED",
+      "screenSubtext": "YOU ARE NOT THE ORIGINAL",
+      "clockReverse": false,
+      "glitchActive": true,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.12,
+      "crimsonIntensity": 0.85,
+      "hudTime": "02:18",
+      "hudLocation": "DOOR SENSOR",
+      "hudAlert": "IMPOSTER",
+      "hudTone": "crimson",
+      "snapZoomOnStart": true,
+      "rainActive": false,
+      "fogIntensity": 0.16,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": -1,
+          "expression": "shocked",
+          "pose": "holdIdCard"
+        }
+      ]
+    },
+    {
+      "startSec": 19.939,
+      "endSec": 23.263,
+      "mode": "storyScene",
+      "backdrop": "controlRoom",
+      "focalProp": "cctvGrid",
+      "lightingMood": "coldBlue",
+      "propLabel": "AI CLONE ACTIVE",
+      "screenHeadline": "AVATAR REPLACEMENT",
+      "screenSubtext": "MANAGEMENT SWAPPED IDENTITY",
+      "clockReverse": false,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.12,
+      "crimsonIntensity": 0.85,
+      "hudTime": "02:22",
+      "hudLocation": "SERVER 09",
+      "hudAlert": "CLONE ON",
+      "hudTone": "crimson",
+      "snapZoomOnStart": true,
+      "rainActive": false,
+      "fogIntensity": 0.16,
+      "agents": [
+        {
+          "character": "stranger",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "smirk",
+          "pose": "guardConsole"
+        }
+      ]
+    },
+    {
+      "startSec": 23.263,
+      "endSec": 26.586,
+      "mode": "storyScene",
+      "backdrop": "room",
+      "focalProp": "none",
+      "lightingMood": "tungsten",
+      "propLabel": "SYSTEM QUESTION",
+      "screenHeadline": "WHO IS OWNER?",
+      "screenSubtext": "IDENTITY ERASED BY SYSTEM",
+      "clockReverse": false,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.12,
+      "crimsonIntensity": 0.85,
+      "hudTime": "02:25",
+      "hudLocation": "GLOBAL",
+      "hudAlert": "OVERRIDE",
+      "hudTone": "crimson",
+      "snapZoomOnStart": true,
+      "rainActive": false,
+      "fogIntensity": 0.16,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "neutral",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 26.586,
+      "endSec": 29.909,
+      "mode": "storyScene",
+      "backdrop": "classroom",
+      "focalProp": "wallClock",
+      "lightingMood": "inverterGreen",
+      "propLabel": "TIME STANDS",
+      "screenHeadline": "RESTART SYSTEM",
+      "screenSubtext": "EMERGENCY LIGHTS STABLE",
+      "clockReverse": true,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "02:00",
+      "hudLocation": "ROOM 402",
+      "hudAlert": "STABLE",
+      "hudTone": "normal",
+      "snapZoomOnStart": false,
+      "rainActive": true,
+      "fogIntensity": 0.06,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "neutral",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 29.909,
+      "endSec": 33.232,
+      "mode": "storyScene",
+      "backdrop": "classroom",
+      "focalProp": "smartBoard",
+      "lightingMood": "tubeFlicker",
+      "propLabel": "LOOP CONTINUES",
+      "screenHeadline": "VIRTUAL FEED",
+      "screenSubtext": "THE LECTURE NEVER STOPS",
+      "clockReverse": false,
+      "glitchActive": true,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "02:05",
+      "hudLocation": "ROOM 402",
+      "hudAlert": "STREAM ON",
+      "hudTone": "normal",
+      "snapZoomOnStart": false,
+      "rainActive": true,
+      "fogIntensity": 0.06,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "tense",
+          "pose": "tapPhone"
+        }
+      ]
+    },
+    {
+      "startSec": 33.232,
+      "endSec": 36.556,
+      "mode": "storyScene",
+      "backdrop": "corridor",
+      "focalProp": "phoneAlert",
+      "lightingMood": "coldBlue",
+      "propLabel": "NO SIGNAL",
+      "screenHeadline": "NETWORK BLOCKED",
+      "screenSubtext": "CALLS CANNOT GET THROUGH",
+      "clockReverse": false,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "02:10",
+      "hudLocation": "HALLWAY",
+      "hudAlert": "NO NET",
+      "hudTone": "normal",
+      "snapZoomOnStart": false,
+      "rainActive": true,
+      "fogIntensity": 0.06,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": -1,
+          "expression": "panicked",
+          "pose": "holdPhoneEar"
+        }
+      ]
+    },
+    {
+      "startSec": 36.556,
+      "endSec": 39.879,
+      "mode": "storyScene",
+      "backdrop": "elevator",
+      "focalProp": "biometricDoor",
+      "lightingMood": "tungsten",
+      "propLabel": "LOCKED SHUT",
+      "screenHeadline": "ACCESS DENIED",
+      "screenSubtext": "FLOOR IS RESTRICTED",
+      "clockReverse": false,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "02:12",
+      "hudLocation": "LIFT 03",
+      "hudAlert": "DENIED",
+      "hudTone": "normal",
+      "snapZoomOnStart": false,
+      "rainActive": false,
+      "fogIntensity": 0.06,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "angry",
+          "pose": "reachButton"
+        }
+      ]
+    },
+    {
+      "startSec": 39.879,
+      "endSec": 43.202,
+      "mode": "storyScene",
+      "backdrop": "hospital",
+      "focalProp": "mirrorReflection",
+      "lightingMood": "crimsonAlert",
+      "propLabel": "WHO AM I",
+      "screenHeadline": "FACE MISMATCH",
+      "screenSubtext": "REFLECTION LOOKS DIFFERENT",
+      "clockReverse": false,
+      "glitchActive": true,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.12,
+      "crimsonIntensity": 0.85,
+      "hudTime": "02:16",
+      "hudLocation": "CLINIC",
+      "hudAlert": "CRIMSON",
+      "hudTone": "crimson",
+      "snapZoomOnStart": true,
+      "rainActive": false,
+      "fogIntensity": 0.16,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "shocked",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 43.202,
+      "endSec": 46.525,
+      "mode": "storyScene",
+      "backdrop": "controlRoom",
+      "focalProp": "laptopFeed",
+      "lightingMood": "coldBlue",
+      "propLabel": "AI PROFIT",
+      "screenHeadline": "REVENUE UP",
+      "screenSubtext": "DIGITAL TEACHER SAVES COST",
+      "clockReverse": false,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "02:20",
+      "hudLocation": "FINANCE",
+      "hudAlert": "PROFIT",
+      "hudTone": "normal",
+      "snapZoomOnStart": false,
+      "rainActive": false,
+      "fogIntensity": 0.06,
+      "agents": [
+        {
+          "character": "stranger",
+          "x": 350,
+          "y": 1120,
+          "facing": -1,
+          "expression": "smirk",
+          "pose": "guardConsole"
+        }
+      ]
+    },
+    {
+      "startSec": 46.525,
+      "endSec": 49.849,
+      "mode": "storyScene",
+      "backdrop": "classroom",
+      "focalProp": "evidenceCard",
+      "lightingMood": "tubeFlicker",
+      "propLabel": "CONTRACT ID",
+      "screenHeadline": "TERMS OF USE",
+      "screenSubtext": "CLAUSE 9 GIVES RIGHTS TO AI",
+      "clockReverse": false,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "crimsonIntensity": 0.25,
+      "hudTime": "02:23",
+      "hudLocation": "DESK 01",
+      "hudAlert": "READ",
+      "hudTone": "normal",
+      "snapZoomOnStart": false,
+      "rainActive": true,
+      "fogIntensity": 0.06,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "guilty",
+          "pose": "holdIdCard"
+        }
+      ]
+    },
+    {
+      "startSec": 49.849,
+      "endSec": 53.172,
+      "mode": "storyScene",
+      "backdrop": "room",
+      "focalProp": "none",
+      "lightingMood": "tungsten",
+      "propLabel": "FINAL VERDICT",
+      "screenHeadline": "HUMAN ERA END",
+      "screenSubtext": "SYSTEM TAKES TOTAL CONTROL",
+      "clockReverse": false,
+      "glitchActive": false,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.12,
+      "crimsonIntensity": 0.85,
+      "hudTime": "02:27",
+      "hudLocation": "SYSTEM",
+      "hudAlert": "END",
+      "hudTone": "crimson",
+      "snapZoomOnStart": true,
+      "rainActive": false,
+      "fogIntensity": 0.16,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "tense",
+          "pose": "idle"
+        }
+      ]
+    },
+    {
+      "startSec": 53.172,
+      "endSec": 56.495,
+      "mode": "storyScene",
+      "backdrop": "classroom",
+      "focalProp": "wallClock",
+      "lightingMood": "inverterGreen",
+      "propLabel": "END OF LINE",
+      "screenHeadline": "GAME OVER",
+      "screenSubtext": "WHO IS THE TRUE OWNER NOW",
+      "clockReverse": false,
+      "glitchActive": true,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.12,
+      "crimsonIntensity": 0.85,
+      "hudTime": "02:30",
+      "hudLocation": "ROOM 402",
+      "hudAlert": "SHUTDOWN",
+      "hudTone": "crimson",
+      "snapZoomOnStart": true,
+      "rainActive": true,
+      "fogIntensity": 0.16,
+      "agents": [
+        {
+          "character": "aarav",
+          "x": 350,
+          "y": 1120,
+          "facing": 1,
+          "expression": "neutral",
+          "pose": "idle"
+        }
+      ]
+    }
+  ]
+}

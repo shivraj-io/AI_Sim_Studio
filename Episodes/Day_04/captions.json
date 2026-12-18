@@ -1,0 +1,990 @@
+{
+  "episode_id": "Day_04",
+  "durationSec": 49.76,
+  "audioFile": "audio/day04_mixed.wav",
+  "captions": [
+    {
+      "id": "c-1",
+      "startSec": 0.015,
+      "endSec": 1.103,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "रात",
+          "startSec": 0.015,
+          "endSec": 0.245
+        },
+        {
+          "text": "के",
+          "startSec": 0.245,
+          "endSec": 0.374
+        },
+        {
+          "text": "बारह",
+          "startSec": 0.374,
+          "endSec": 0.704
+        },
+        {
+          "text": "बजकर",
+          "startSec": 0.704,
+          "endSec": 1.103
+        }
+      ]
+    },
+    {
+      "id": "c-2",
+      "startSec": 1.103,
+      "endSec": 2.45,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "चालीस",
+          "startSec": 1.103,
+          "endSec": 1.462
+        },
+        {
+          "text": "मिनट",
+          "startSec": 1.462,
+          "endSec": 1.792
+        },
+        {
+          "text": "पर",
+          "startSec": 1.792,
+          "endSec": 1.991
+        },
+        {
+          "text": "लैपटॉप",
+          "startSec": 1.991,
+          "endSec": 2.45
+        }
+      ]
+    },
+    {
+      "id": "c-3",
+      "startSec": 2.45,
+      "endSec": 3.698,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "की",
+          "startSec": 2.45,
+          "endSec": 2.58
+        },
+        {
+          "text": "स्क्रीन",
+          "startSec": 2.58,
+          "endSec": 3.069
+        },
+        {
+          "text": "पर",
+          "startSec": 3.069,
+          "endSec": 3.269
+        },
+        {
+          "text": "अचानक",
+          "startSec": 3.269,
+          "endSec": 3.698
+        }
+      ]
+    },
+    {
+      "id": "c-4",
+      "startSec": 3.698,
+      "endSec": 5.175,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "वीडियो",
+          "startSec": 3.698,
+          "endSec": 4.087
+        },
+        {
+          "text": "कॉल",
+          "startSec": 4.087,
+          "endSec": 4.317
+        },
+        {
+          "text": "चमक",
+          "startSec": 4.317,
+          "endSec": 4.616
+        },
+        {
+          "text": "उठती",
+          "startSec": 4.616,
+          "endSec": 4.945
+        },
+        {
+          "text": "है।",
+          "startSec": 4.945,
+          "endSec": 5.175
+        }
+      ]
+    },
+    {
+      "id": "c-5",
+      "startSec": 5.67,
+      "endSec": 7.106,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "वर्दी",
+          "startSec": 5.67,
+          "endSec": 6.062
+        },
+        {
+          "text": "पहने",
+          "startSec": 6.062,
+          "endSec": 6.421
+        },
+        {
+          "text": "एक",
+          "startSec": 6.421,
+          "endSec": 6.638
+        },
+        {
+          "text": "ऑफिसर",
+          "startSec": 6.638,
+          "endSec": 7.106
+        }
+      ]
+    },
+    {
+      "id": "c-6",
+      "startSec": 7.106,
+      "endSec": 8.39,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "गंभीर",
+          "startSec": 7.106,
+          "endSec": 7.498
+        },
+        {
+          "text": "आवाज",
+          "startSec": 7.498,
+          "endSec": 7.857
+        },
+        {
+          "text": "में",
+          "startSec": 7.857,
+          "endSec": 8.031
+        },
+        {
+          "text": "कहता",
+          "startSec": 8.031,
+          "endSec": 8.39
+        }
+      ]
+    },
+    {
+      "id": "c-7",
+      "startSec": 8.39,
+      "endSec": 9.282,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "है",
+          "startSec": 8.39,
+          "endSec": 8.531
+        },
+        {
+          "text": "कि",
+          "startSec": 8.531,
+          "endSec": 8.673
+        },
+        {
+          "text": "आपके",
+          "startSec": 8.673,
+          "endSec": 9.032
+        },
+        {
+          "text": "नाम",
+          "startSec": 9.032,
+          "endSec": 9.282
+        }
+      ]
+    },
+    {
+      "id": "c-8",
+      "startSec": 9.282,
+      "endSec": 10.675,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "से",
+          "startSec": 9.282,
+          "endSec": 9.423
+        },
+        {
+          "text": "अवैध",
+          "startSec": 9.423,
+          "endSec": 9.782
+        },
+        {
+          "text": "पार्सल",
+          "startSec": 9.782,
+          "endSec": 10.283
+        },
+        {
+          "text": "पकड़ा",
+          "startSec": 10.283,
+          "endSec": 10.675
+        }
+      ]
+    },
+    {
+      "id": "c-9",
+      "startSec": 10.675,
+      "endSec": 11.175,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "गया",
+          "startSec": 10.675,
+          "endSec": 10.925
+        },
+        {
+          "text": "है।",
+          "startSec": 10.925,
+          "endSec": 11.175
+        }
+      ]
+    },
+    {
+      "id": "c-10",
+      "startSec": 11.61,
+      "endSec": 12.655,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "घबराहट",
+          "startSec": 11.61,
+          "endSec": 12.137
+        },
+        {
+          "text": "में",
+          "startSec": 12.137,
+          "endSec": 12.297
+        },
+        {
+          "text": "दिल",
+          "startSec": 12.297,
+          "endSec": 12.525
+        },
+        {
+          "text": "की",
+          "startSec": 12.525,
+          "endSec": 12.655
+        }
+      ]
+    },
+    {
+      "id": "c-11",
+      "startSec": 12.655,
+      "endSec": 13.898,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "धड़कन",
+          "startSec": 12.655,
+          "endSec": 13.082
+        },
+        {
+          "text": "तेज",
+          "startSec": 13.082,
+          "endSec": 13.311
+        },
+        {
+          "text": "होने",
+          "startSec": 13.311,
+          "endSec": 13.57
+        },
+        {
+          "text": "लगती",
+          "startSec": 13.57,
+          "endSec": 13.898
+        }
+      ]
+    },
+    {
+      "id": "c-12",
+      "startSec": 13.898,
+      "endSec": 14.684,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "है",
+          "startSec": 13.898,
+          "endSec": 14.028
+        },
+        {
+          "text": "और",
+          "startSec": 14.028,
+          "endSec": 14.227
+        },
+        {
+          "text": "कमरे",
+          "startSec": 14.227,
+          "endSec": 14.555
+        },
+        {
+          "text": "का",
+          "startSec": 14.555,
+          "endSec": 14.684
+        }
+      ]
+    },
+    {
+      "id": "c-13",
+      "startSec": 14.684,
+      "endSec": 16.515,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "सन्नाटा",
+          "startSec": 14.684,
+          "endSec": 15.172
+        },
+        {
+          "text": "डरावना",
+          "startSec": 15.172,
+          "endSec": 15.63
+        },
+        {
+          "text": "लगने",
+          "startSec": 15.63,
+          "endSec": 15.958
+        },
+        {
+          "text": "लगता",
+          "startSec": 15.958,
+          "endSec": 16.286
+        },
+        {
+          "text": "है।",
+          "startSec": 16.286,
+          "endSec": 16.515
+        }
+      ]
+    },
+    {
+      "id": "c-14",
+      "startSec": 16.995,
+      "endSec": 18.003,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "वो",
+          "startSec": 16.995,
+          "endSec": 17.12
+        },
+        {
+          "text": "कॉलर",
+          "startSec": 17.12,
+          "endSec": 17.437
+        },
+        {
+          "text": "धमकी",
+          "startSec": 17.437,
+          "endSec": 17.754
+        },
+        {
+          "text": "देता",
+          "startSec": 17.754,
+          "endSec": 18.003
+        }
+      ]
+    },
+    {
+      "id": "c-15",
+      "startSec": 18.003,
+      "endSec": 18.887,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "है",
+          "startSec": 18.003,
+          "endSec": 18.128
+        },
+        {
+          "text": "कि",
+          "startSec": 18.128,
+          "endSec": 18.253
+        },
+        {
+          "text": "अगर",
+          "startSec": 18.253,
+          "endSec": 18.541
+        },
+        {
+          "text": "तुरंत",
+          "startSec": 18.541,
+          "endSec": 18.887
+        }
+      ]
+    },
+    {
+      "id": "c-16",
+      "startSec": 18.887,
+      "endSec": 19.981,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "जुर्माना",
+          "startSec": 18.887,
+          "endSec": 19.386
+        },
+        {
+          "text": "नहीं",
+          "startSec": 19.386,
+          "endSec": 19.636
+        },
+        {
+          "text": "भरा",
+          "startSec": 19.636,
+          "endSec": 19.856
+        },
+        {
+          "text": "तो",
+          "startSec": 19.856,
+          "endSec": 19.981
+        }
+      ]
+    },
+    {
+      "id": "c-17",
+      "startSec": 19.981,
+      "endSec": 21.374,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "आपको",
+          "startSec": 19.981,
+          "endSec": 20.298
+        },
+        {
+          "text": "डिजिटल",
+          "startSec": 20.298,
+          "endSec": 20.74
+        },
+        {
+          "text": "अरेस्ट",
+          "startSec": 20.74,
+          "endSec": 21.182,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "कर",
+          "startSec": 21.182,
+          "endSec": 21.374
+        }
+      ]
+    },
+    {
+      "id": "c-18",
+      "startSec": 21.374,
+      "endSec": 22.065,
+      "isTwist": false,
+      "words": [
+        {
+          "text": "लिया",
+          "startSec": 21.374,
+          "endSec": 21.623
+        },
+        {
+          "text": "जाएगा।",
+          "startSec": 21.623,
+          "endSec": 22.065
+        }
+      ]
+    },
+    {
+      "id": "c-19",
+      "startSec": 22.605,
+      "endSec": 23.978,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "कांपते",
+          "startSec": 22.605,
+          "endSec": 23.017
+        },
+        {
+          "text": "हाथों",
+          "startSec": 23.017,
+          "endSec": 23.323
+        },
+        {
+          "text": "से",
+          "startSec": 23.323,
+          "endSec": 23.46
+        },
+        {
+          "text": "स्क्रीन",
+          "startSec": 23.46,
+          "endSec": 23.978,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-20",
+      "startSec": 23.978,
+      "endSec": 24.876,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "को",
+          "startSec": 23.978,
+          "endSec": 24.115
+        },
+        {
+          "text": "गौर",
+          "startSec": 24.115,
+          "endSec": 24.358
+        },
+        {
+          "text": "से",
+          "startSec": 24.358,
+          "endSec": 24.495
+        },
+        {
+          "text": "देखने",
+          "startSec": 24.495,
+          "endSec": 24.876,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-21",
+      "startSec": 24.876,
+      "endSec": 25.784,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "पर",
+          "startSec": 24.876,
+          "endSec": 25.087
+        },
+        {
+          "text": "एक",
+          "startSec": 25.087,
+          "endSec": 25.298
+        },
+        {
+          "text": "अजीब",
+          "startSec": 25.298,
+          "endSec": 25.646
+        },
+        {
+          "text": "सी",
+          "startSec": 25.646,
+          "endSec": 25.784
+        }
+      ]
+    },
+    {
+      "id": "c-22",
+      "startSec": 25.784,
+      "endSec": 27.795,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "तकनीकी",
+          "startSec": 25.784,
+          "endSec": 26.57
+        },
+        {
+          "text": "कमी",
+          "startSec": 26.57,
+          "endSec": 26.812
+        },
+        {
+          "text": "नजर",
+          "startSec": 26.812,
+          "endSec": 27.129
+        },
+        {
+          "text": "आती",
+          "startSec": 27.129,
+          "endSec": 27.372
+        },
+        {
+          "text": "है।",
+          "startSec": 27.372,
+          "endSec": 27.615
+        }
+      ]
+    },
+    {
+      "id": "c-23",
+      "startSec": 27.795,
+      "endSec": 29.351,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "कॉल",
+          "startSec": 27.795,
+          "endSec": 28.089
+        },
+        {
+          "text": "पर",
+          "startSec": 28.089,
+          "endSec": 28.344
+        },
+        {
+          "text": "दिख",
+          "startSec": 28.344,
+          "endSec": 28.637
+        },
+        {
+          "text": "रहे",
+          "startSec": 28.637,
+          "endSec": 29.351
+        }
+      ]
+    },
+    {
+      "id": "c-24",
+      "startSec": 29.351,
+      "endSec": 31.061,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "फर्जी",
+          "startSec": 29.351,
+          "endSec": 29.81
+        },
+        {
+          "text": "अधिकारी",
+          "startSec": 29.81,
+          "endSec": 30.435
+        },
+        {
+          "text": "की",
+          "startSec": 30.435,
+          "endSec": 30.601
+        },
+        {
+          "text": "जैकेट",
+          "startSec": 30.601,
+          "endSec": 31.061,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-25",
+      "startSec": 31.061,
+      "endSec": 33.475,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "का",
+          "startSec": 31.061,
+          "endSec": 31.227
+        },
+        {
+          "text": "नेमप्लेट",
+          "startSec": 31.227,
+          "endSec": 31.98
+        },
+        {
+          "text": "आपके",
+          "startSec": 31.98,
+          "endSec": 33.016
+        },
+        {
+          "text": "कॉलेज",
+          "startSec": 33.016,
+          "endSec": 33.475,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-26",
+      "startSec": 33.475,
+      "endSec": 34.815,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "सीनियर",
+          "startSec": 33.475,
+          "endSec": 34.062
+        },
+        {
+          "text": "का",
+          "startSec": 34.062,
+          "endSec": 34.228
+        },
+        {
+          "text": "निकला।",
+          "startSec": 34.228,
+          "endSec": 34.815,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-27",
+      "startSec": 35.235,
+      "endSec": 37.131,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "वही",
+          "startSec": 35.235,
+          "endSec": 35.501
+        },
+        {
+          "text": "सीनियर",
+          "startSec": 35.501,
+          "endSec": 36.033
+        },
+        {
+          "text": "जिसने",
+          "startSec": 36.033,
+          "endSec": 36.449
+        },
+        {
+          "text": "इंटरव्यू",
+          "startSec": 36.449,
+          "endSec": 37.131,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-28",
+      "startSec": 37.131,
+      "endSec": 38.461,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "के",
+          "startSec": 37.131,
+          "endSec": 37.282
+        },
+        {
+          "text": "बहाने",
+          "startSec": 37.282,
+          "endSec": 37.698
+        },
+        {
+          "text": "आपका",
+          "startSec": 37.698,
+          "endSec": 38.08
+        },
+        {
+          "text": "आधार",
+          "startSec": 38.08,
+          "endSec": 38.461,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-29",
+      "startSec": 38.461,
+      "endSec": 39.756,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "और",
+          "startSec": 38.461,
+          "endSec": 38.692
+        },
+        {
+          "text": "पैन",
+          "startSec": 38.692,
+          "endSec": 38.958
+        },
+        {
+          "text": "कार्ड",
+          "startSec": 38.958,
+          "endSec": 39.375
+        },
+        {
+          "text": "अपने",
+          "startSec": 39.375,
+          "endSec": 39.756,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-30",
+      "startSec": 39.756,
+      "endSec": 41.19,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "फोन",
+          "startSec": 39.756,
+          "endSec": 40.022
+        },
+        {
+          "text": "में",
+          "startSec": 40.022,
+          "endSec": 40.207
+        },
+        {
+          "text": "स्कैन",
+          "startSec": 40.207,
+          "endSec": 40.623
+        },
+        {
+          "text": "किया",
+          "startSec": 40.623,
+          "endSec": 40.924
+        },
+        {
+          "text": "था।",
+          "startSec": 40.924,
+          "endSec": 41.19
+        }
+      ]
+    },
+    {
+      "id": "c-31",
+      "startSec": 41.625,
+      "endSec": 43.168,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "अब",
+          "startSec": 41.625,
+          "endSec": 41.885
+        },
+        {
+          "text": "आप",
+          "startSec": 41.885,
+          "endSec": 42.145
+        },
+        {
+          "text": "बताइए—",
+          "startSec": 42.145,
+          "endSec": 43.168,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-32",
+      "startSec": 43.168,
+      "endSec": 44.883,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "क्या",
+          "startSec": 43.168,
+          "endSec": 43.506
+        },
+        {
+          "text": "यह",
+          "startSec": 43.506,
+          "endSec": 43.766
+        },
+        {
+          "text": "अनजान",
+          "startSec": 43.766,
+          "endSec": 44.325
+        },
+        {
+          "text": "साइबर",
+          "startSec": 44.325,
+          "endSec": 44.883,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-33",
+      "startSec": 44.883,
+      "endSec": 46.005,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "ठग",
+          "startSec": 44.883,
+          "endSec": 45.143
+        },
+        {
+          "text": "का",
+          "startSec": 45.143,
+          "endSec": 45.312
+        },
+        {
+          "text": "जाल",
+          "startSec": 45.312,
+          "endSec": 45.611,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "था,",
+          "startSec": 45.611,
+          "endSec": 45.78
+        }
+      ]
+    },
+    {
+      "id": "c-34",
+      "startSec": 46.005,
+      "endSec": 48.095,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "या",
+          "startSec": 46.005,
+          "endSec": 46.198
+        },
+        {
+          "text": "आपके",
+          "startSec": 46.198,
+          "endSec": 46.687
+        },
+        {
+          "text": "भरोसेमंद",
+          "startSec": 46.687,
+          "endSec": 47.562
+        },
+        {
+          "text": "दोस्त",
+          "startSec": 47.562,
+          "endSec": 48.095,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "id": "c-35",
+      "startSec": 48.095,
+      "endSec": 49.8,
+      "isTwist": true,
+      "words": [
+        {
+          "text": "की",
+          "startSec": 48.095,
+          "endSec": 48.288
+        },
+        {
+          "text": "खतरनाक",
+          "startSec": 48.288,
+          "endSec": 49.074
+        },
+        {
+          "text": "साजिश",
+          "startSec": 49.074,
+          "endSec": 49.607
+        },
+        {
+          "text": "थी?",
+          "startSec": 49.607,
+          "endSec": 49.8
+        }
+      ]
+    }
+  ]
+}

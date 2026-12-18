@@ -1,0 +1,120 @@
+{
+  "episode_id": "Day_09",
+  "episode_title_hi": "उल्टी चलती घड़ी",
+  "episode_title_en": "(Reversing Clock)",
+  "trend_angle": "Severe carbon monoxide poisoning mimicking a supernatural time loop in a deserted railway waiting room.",
+  "topic": "An exhausted night-shift worker discovers the railway waiting room clock is running backward to trap him in a time loop.",
+  "setting": "A dimly lit railway waiting room at 3:15 AM with a flickering wall clock and the distant sound of passing freight trains.",
+  "twist_core": "The clock isn't reversing time; the protagonist is actually experiencing severe carbon monoxide poisoning from a faulty room heater, and the looping minutes correspond to the exact duration of his impending asphyxiation.",
+  "keywords": [
+    "railway",
+    "waiting room",
+    "clock",
+    "time loop",
+    "carbon monoxide",
+    "heater",
+    "asphyxiation",
+    "घड़ी",
+    "वेटिंग रूम",
+    "ट्रेन",
+    "खेत",
+    "रात",
+    "सांस"
+  ],
+  "word_count": 148,
+  "generator_model": "gemini-3.5-flash-lite",
+  "created_at": "2026-12-14T17:47:44+05:30",
+  "topic_guard_pre": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.22,
+    "reason": "While the candidate shares the recurring 'exhausted night-shift worker' protagonist framing and 3 AM setting seen in Day_06, Day_07, and Day_08 (and a loose railway adjacency to Day_05), its core premise of a backward-running clock and its physiological twist of carbon monoxide poisoning from a faulty heater are completely distinct from all previous cyber-scam, AI, murder, and corporate-conspiracy twists.",
+    "suggested_pivot": "",
+    "offline_score": 0.185,
+    "offline_shared_concepts": [
+      "am",
+      "dimly",
+      "lit",
+      "room"
+    ],
+    "semantic_model": "gemini-4-hydrogen"
+  },
+  "topic_guard_post": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.25,
+    "reason": "The candidate involves a railway waiting room time loop that is actually carbon monoxide asphyxiation poisoning, which differs in core medical/physical twist mechanics from past episodes dealing with corporate lifts, voice clones, cyber arrests, USSD forwarding, microcapsules, ATM facial recognition insurance, or AI coaching deepfakes.",
+    "suggested_pivot": "",
+    "offline_score": 0.124,
+    "offline_shared_concepts": [
+      "actually",
+      "am",
+      "exhausted",
+      "flickering",
+      "him",
+      "night",
+      "protagonist",
+      "shift",
+      "trap",
+      "worker"
+    ],
+    "semantic_model": "gemini-3.5-flash-lite"
+  },
+  "visual_beat_plan": [
+    {
+      "timestamp": "0–5s (Hook)",
+      "description": "Slow push-in on a 2D cutout wall clock whose metal hands jerk counterclockwise from 3:15 to 3:14 against cracked lime plaster."
+    },
+    {
+      "timestamp": "5–25s (Build-up)",
+      "description": "Pan across a shadow-theatre waiting room where a weary commuter stares at his freezing smartphone while blue gas flames flicker near the floor."
+    },
+    {
+      "timestamp": "25–45s (Twist)",
+      "description": "Snap-zoom on the faulty gas heater valves emitting silent fumes as the cutout protagonist clutches his throat in tightening darkness."
+    },
+    {
+      "timestamp": "45–60s (Dilemma)",
+      "description": "Static wide frame of the dim waiting room door under a heavy red emergency vignette as the final moral question hangs on screen."
+    }
+  ],
+  "sfx_cues": [
+    "Slow rhythmic metallic ticking of a wall clock moving backward",
+    "Faint hollow hum of a faulty gas heater burner",
+    "Distant low rumble of a passing freight train outside",
+    "Sharp dry rasp of heavy breathing in a confined room",
+    "Subtle electric buzz of a dying fluorescent tube light"
+  ],
+  "youtube": {
+    "title": "जब स्टेशन की घड़ी चलने लगी उल्टी #shorts",
+    "description": "रात के तीन बजे वेटिंग रूम में फंसा यात्री और उल्टी चलती घड़ी का खौफनाक सच। क्या ये वक्त का जाल था या कुछ और? कमेंट में अपनी राय बताएं। #Shorts #PsychologicalThriller #Suspense",
+    "tags": [
+      "railway station thriller",
+      "time loop story",
+      "carbon monoxide danger",
+      "hindi suspense shorts",
+      "dark psychology",
+      "ai sim studio",
+      "station waiting room",
+      "creepy short stories",
+      "vikram betaal style",
+      "thriller shorts"
+    ]
+  },
+  "instagram": {
+    "caption": "घड़ी पीछे जा रही थी या मेरा दिमाग सुन्न पड़ रहा था? रात के 3:15 बजे की यह खौफनाक सच्चाई उड़ा देगी आपके होश। अब आप बताइए—खिड़की तोड़ें या हार मान लें?",
+    "hashtags": [
+      "thrillerstories",
+      "hindisuspense",
+      "darkpsychology",
+      "timeloop",
+      "stationdiaries",
+      "creepyfacts",
+      "aisimstudio",
+      "mindgames",
+      "shortthriller",
+      "mysterystory",
+      "suspensethriller"
+    ]
+  }
+}

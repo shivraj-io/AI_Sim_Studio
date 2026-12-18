@@ -1,0 +1,110 @@
+{
+  "episode_id": "Day_05",
+  "episode_title_hi": "रात की ट्रेन में खतरनाक जाल",
+  "episode_title_en": "(Hotspot Trap)",
+  "trend_angle": "Dark psychology of forced empathy and silent USSD code hijacking on Indian trains.",
+  "topic": "Co-passenger manipulates empathy to borrow phone for emergency call, secretly executing USSD call-forwarding to steal bank OTPs.",
+  "setting": "Dimly lit moving 3AC sleeper train compartment at 23:15 with passing amber lights outside the window.",
+  "twist_core": "The crying stranger's urgent hospital call was actually a stealth USSD code dialing session to divert all incoming bank OTPs to his own device.",
+  "keywords": [
+    "3AC train",
+    "hotspot trap",
+    "USSD code",
+    "OTP scam",
+    "forced empathy",
+    "dark psychology",
+    "ट्रेन का सफर",
+    "साइबर ठग",
+    "आरक्षित डिब्बा",
+    "धोखाधड़ी",
+    "रेलवे सुरक्षा"
+  ],
+  "word_count": 150,
+  "generator_model": "gemini-3.5-flash-lite",
+  "created_at": "2026-12-11T00:35:06+05:30",
+  "topic_guard_pre": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.28,
+    "reason": "The candidate introduces a unique setting (3AC sleeper train compartment at night) and a distinct technical scam mechanism (USSD call-forwarding activation via emotional manipulation). While past episodes (Day_02 and Day_04) feature digital scams, the premise, setting, and psychological trap are entirely novel.",
+    "suggested_pivot": "",
+    "offline_score": 0.18,
+    "offline_shared_concepts": [
+      "call",
+      "dimly",
+      "lit"
+    ],
+    "semantic_model": "gemini-3.5-flash"
+  },
+  "topic_guard_post": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.12,
+    "reason": "The candidate episode focuses on a train co-passenger USSD code-forwarding phone scam, which is conceptually and structurally distinct from past episodes covering lift murder, AI voice cloning, dark psychology texting, and digital arrest scams.",
+    "suggested_pivot": "",
+    "offline_score": 0.07,
+    "offline_shared_concepts": [
+      "call",
+      "emergency",
+      "own",
+      "voice"
+    ],
+    "semantic_model": "gemini-3.5-flash-lite"
+  },
+  "visual_beat_plan": [
+    {
+      "timestamp": "0–5s (Hook)",
+      "description": "Dim 3AC coupe with warm overhead reading light; slow push-in on a shadow cutout figure weeping on a lower berth."
+    },
+    {
+      "timestamp": "5–25s (Build-up)",
+      "description": "Parallax window layers showing blurred amber trackside poles flashing past as the smartphone changes hands."
+    },
+    {
+      "timestamp": "25–45s (Twist)",
+      "description": "Sudden snap-zoom to the illuminated smartphone screen displaying cryptic USSD strings and star-hash digits."
+    },
+    {
+      "timestamp": "45–60s (Dilemma)",
+      "description": "Harsh red notification glow cast across the protagonist's shadowed cutout face looking down at the empty bank balance."
+    }
+  ],
+  "sfx_cues": [
+    "Rhythmic metallic train clack-clack reverberating through the bogie",
+    "Faint muffled sobbing sound of a distressed co-passenger",
+    "Rapid mechanical tapping on a glass smartphone screen",
+    "Sharp electronic chime of a banking transaction SMS notification",
+    "Low frequency ambient drone of passing night wind"
+  ],
+  "youtube": {
+    "title": "ट्रेन में अजनबी को फोन देना पड़ा भारी #shorts",
+    "description": "रात के सफर में मदद का नाटक और फिर बैंक अकाउंट खाली! क्या आपने कभी ऐसा धोखा देखा है? कमेंट में अपनी राय बताएं। #shorts #cybercrime #darkpsychology #train",
+    "tags": [
+      "shorts",
+      "train scam",
+      "otp fraud",
+      "dark psychology",
+      "cyber safety",
+      "indian railways",
+      "suspense story",
+      "viral shorts"
+    ]
+  },
+  "instagram": {
+    "caption": "जब मदद का हाथ बढ़ाना आपकी सबसे बड़ी भूल बन जाए... ट्रेन में हुआ खतरनाक साइबर खेल। क्या आप ऐसे वक्त फोन देते? नीचे कमेंट करें।",
+    "hashtags": [
+      "reels",
+      "cybercrime",
+      "trainscam",
+      "darkpsychology",
+      "otpsecurity",
+      "indianshut",
+      "suspensestory",
+      "awareness",
+      "thriller",
+      "psychologytricks",
+      "mindgames",
+      "viralreels"
+    ]
+  }
+}

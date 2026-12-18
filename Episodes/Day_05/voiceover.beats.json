@@ -1,0 +1,98 @@
+{
+  "mode": "auto_directed",
+  "director_model": "gemini-3.8-flash",
+  "beats": [
+    {
+      "index": 0,
+      "beat_type": "hook",
+      "spoken_text": "रात के सन्नाटे में ट्रेन की खड़खड़ाहट के बीच, सामने वाली बर्थ से एक सिसकने की आवाज़ आई।",
+      "style": "Brisk midnight suspense, sharp pitch lift on opening phrase, brief hold, then dropping low on सिसकने की आवाज़.",
+      "pause_ms": 240,
+      "start_byte": 0,
+      "end_byte": 225
+    },
+    {
+      "index": 1,
+      "beat_type": "suspense",
+      "spoken_text": "रोते हुए अजनबी ने मोबाइल की बैटरी खत्म होने का बहाना बनाकर मदद मांगी।",
+      "style": "Tight creeping tension, hushed close-mic eeriness, slight rise on मदद मांगी.",
+      "pause_ms": 200,
+      "start_byte": 226,
+      "end_byte": 407
+    },
+    {
+      "index": 2,
+      "beat_type": "tension",
+      "spoken_text": "उसने कहा कि मां की तबीयत गंभीर है और डॉक्टर को तुरंत फोन करना है।",
+      "style": "Accelerating urgency, breathless emotional delivery, pitch spiking up on तुरंत फोन.",
+      "pause_ms": 220,
+      "start_byte": 408,
+      "end_byte": 575
+    },
+    {
+      "index": 3,
+      "beat_type": "dread",
+      "spoken_text": "तरस खाकर आपने बिना सोचे अपना स्मार्टफोन उसके कांपते हाथों में थमा दिया।",
+      "style": "Foreboding restraint, steady deliberate pace, pitch dropping heavily on थमा दिया.",
+      "pause_ms": 260,
+      "start_byte": 576,
+      "end_byte": 765
+    },
+    {
+      "index": 4,
+      "beat_type": "suspense",
+      "spoken_text": "उसकी उंगलियां नंबर मिलाने के बजाय स्क्रीन पर बेहद तेजी से कुछ टाइप करने लगीं।",
+      "style": "Sudden increase in vocal tempo, hushed tension, sharp focus on तेजी से कुछ टाइप.",
+      "pause_ms": 220,
+      "start_byte": 766,
+      "end_byte": 969
+    },
+    {
+      "index": 5,
+      "beat_type": "realization",
+      "spoken_text": "स्टार और हैश वाले कुछ अजीब कोड स्क्रीन पर झिलमिलाए<short pause> और गायब हो गए।",
+      "style": "Cold eerie chill, sudden clarity, punching अजीब कोड and dropping dark on गायब हो गए.",
+      "pause_ms": 300,
+      "start_byte": 970,
+      "end_byte": 1152
+    },
+    {
+      "index": 6,
+      "beat_type": "calm_reveal",
+      "spoken_text": "आपको लगा कि शायद नेटवर्क की समस्या है या वो कोई नया नंबर डायल कर रहा है।",
+      "style": "Quiet sudden contrast, softer hushed false relief, neutral relaxed inflection.",
+      "pause_ms": 250,
+      "start_byte": 1153,
+      "end_byte": 1337
+    },
+    {
+      "index": 7,
+      "beat_type": "panic",
+      "spoken_text": "<gasp> लेकिन असलियत तब खुली जब बैंक खाते से सारे पैसे कटने का मैसेज आ गया!",
+      "style": "Explosive dramatic shock, trembling breathless panic, high pitch on सारे पैसे कटने.",
+      "pause_ms": 320,
+      "start_byte": 1338,
+      "end_byte": 1516
+    },
+    {
+      "index": 8,
+      "beat_type": "twist",
+      "spoken_text": "वो कॉल अस्पताल की नहीं बल्कि आपके सारे ओटीपी चुराने की एक चाल थी!",
+      "style": "Cold chilling revelation, heavy authoritative punch on ओटीपी चुराने, dark drop on चाल थी.",
+      "pause_ms": 350,
+      "start_byte": 1517,
+      "end_byte": 1684
+    },
+    {
+      "index": 9,
+      "beat_type": "moral_outro",
+      "spoken_text": "अब आप बताइए—क्या किसी अजनबी की मदद में अपनी सुरक्षा ताक पर रखना सही है?",
+      "style": "Commanding storyteller authority, strong punch on अब, rhetorical lift on मदद, then staircasing pitch down to the end.",
+      "pause_ms": 400,
+      "start_byte": 1685,
+      "end_byte": 1868
+    }
+  ],
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Algenib"
+}

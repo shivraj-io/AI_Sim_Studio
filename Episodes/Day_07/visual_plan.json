@@ -1,0 +1,29 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "shots": [
+    {
+      "state": "captcha",
+      "headline": "Typing For 2 Hours",
+      "subtext": "Rahul sits at the hostel desk.",
+      "alert": "START"
+    },
+    {
+      "state": "credit",
+      "headline": "₹500 Credited",
+      "subtext": "Money added to the wallet.",
+      "alert": "PAID"
+    },
+    {
+      "state": "proof",
+      "headline": "Same Transaction ID",
+      "subtext": "All withdrawal proofs are fake.",
+      "alert": "TRICK"
+    },
+    {
+      "state": "fee",
+      "headline": "New Fee Condition",
+      "subtext": "System stops money withdrawal.",
+      "alert": "TRAPPED"
+    }
+  ]
+}

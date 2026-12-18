@@ -1,0 +1,114 @@
+{
+  "episode_id": "Day_04",
+  "episode_title_hi": "आधी रात का डिजिटल अरेस्ट स्कैम",
+  "episode_title_en": "(Midnight Digital Arrest)",
+  "trend_angle": "Dark psychology of AI deepfake video call scams targeting stressed students in rented rooms",
+  "topic": "Midnight digital arrest fake cyber police video call scam in a rented room",
+  "setting": "Dimly lit kiraye ka kamra study desk at 00:40 AM with laptop screen glowing on the student's face",
+  "twist_core": "The student notices the cyber inspector's badge number belongs to his own college senior who borrowed his Aadhaar copy last week.",
+  "keywords": [
+    "Digital arrest",
+    "डिजिटल अरेस्ट",
+    "Cyber police",
+    "साइबर पुलिस",
+    "Deepfake",
+    "डीपफेक",
+    "Kiraye ka kamra",
+    "किराए का कमरा",
+    "Scam",
+    "स्कैम",
+    "Aadhaar",
+    "आधार"
+  ],
+  "word_count": 137,
+  "generator_model": "gemini-3.5-flash-lite",
+  "created_at": "2026-12-11T00:28:25+05:30",
+  "topic_guard_pre": {
+    "is_duplicate": false,
+    "matched_episode": "Day_02",
+    "similarity_score": 0.52,
+    "reason": "Both episodes involve late-night AI-enabled cyber scams with personal data leaks, but Day_02 centers on emergency father voice cloning for UPI money transfer, whereas the candidate focuses on a Digital Arrest fake cyber police video call regarding an illegal parcel.",
+    "suggested_pivot": "To avoid overlap with AI-scam themes, pivot the twist so the student discovers the scammer is using real-time surveillance feeds from within his own rented room, turning a cyber fraud story into an immediate physical threat.",
+    "offline_score": 0.115,
+    "offline_shared_concepts": [
+      "00",
+      "ai",
+      "am",
+      "call",
+      "scam"
+    ],
+    "semantic_model": "gemini-3.5-flash"
+  },
+  "topic_guard_post": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.15,
+    "reason": "The candidate deals with a digital arrest scam involving a college senior and stolen identity documents, which is distinct in theme, setup, and twist from the past episodes dealing with a lift murder, an AI voice-clone scam, and dark psychology notification baiting.",
+    "suggested_pivot": "",
+    "offline_score": 0.124,
+    "offline_shared_concepts": [
+      "00",
+      "am",
+      "call",
+      "friend",
+      "own",
+      "scam",
+      "voice"
+    ],
+    "semantic_model": "gemini-3.5-flash-lite"
+  },
+  "visual_beat_plan": [
+    {
+      "timestamp": "0–5s (Hook)",
+      "description": "Close-up on a dark room with a sudden harsh blue laptop screen glow hitting the cutout student's tense face."
+    },
+    {
+      "timestamp": "5–25s (Build-up)",
+      "description": "Camera tracks slowly past the student's shoulder toward the laptop showing a rigid police officer in uniform."
+    },
+    {
+      "timestamp": "25–45s (Twist)",
+      "description": "Snap-zoom into the screen badge detail, revealing the familiar name tag under harsh flickering desk light."
+    },
+    {
+      "timestamp": "45–60s (Dilemma)",
+      "description": "Wide shot of the silent room as the laptop screen blinks off, leaving long deep shadows across the desk."
+    }
+  ],
+  "sfx_cues": [
+    "Flickering fluorescent tube light hum",
+    "Sharp laptop notification chime",
+    "Distant stray dog barking outside window",
+    "Creaking wooden study chair shift",
+    "Heavy digital glitch static burst"
+  ],
+  "youtube": {
+    "title": "Midnight Digital Arrest Scam Exposed! #shorts",
+    "description": "A late night video call claims you are under digital arrest. But look closely at the badge. Comment your thoughts! #shorts #cybersecurity #thriller",
+    "tags": [
+      "digital arrest scam",
+      "cyber crime india",
+      "deepfake alert",
+      "dark psychology",
+      "suspense shorts",
+      "ai scam",
+      "vikram betaal",
+      "student life thriller"
+    ]
+  },
+  "instagram": {
+    "caption": "Jab cyber police ki uniform wala video call raat ko achanak screen par aaye... par badge par apne hi dost ka naam dikhe toh? 樂 What would you do next?",
+    "hashtags": [
+      "digitalarrest",
+      "cybercrime",
+      "deepfake",
+      "darkpsychology",
+      "scamalert",
+      "thriller",
+      "suspense",
+      "indianstories",
+      "mindgames",
+      "shortfilm"
+    ]
+  }
+}

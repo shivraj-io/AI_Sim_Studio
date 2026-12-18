@@ -1,0 +1,80 @@
+{
+  "mode": "auto_directed",
+  "director_model": "gemini-4-hydrogen",
+  "beats": [
+    {
+      "index": 0,
+      "beat_type": "hook",
+      "spoken_text": "रात के बारह बजकर चालीस मिनट पर लैपटॉप की स्क्रीन पर अचानक वीडियो कॉल चमक उठती है।",
+      "style": "Brisk midnight suspense at a crisp pace; lift pitch urgently on the opening time phrase, hold briefly, then punch the sudden video call with sharp intrigue and drop slightly at the end.",
+      "pause_ms": 250,
+      "start_byte": 0,
+      "end_byte": 211
+    },
+    {
+      "index": 1,
+      "beat_type": "tension",
+      "spoken_text": "वर्दी पहने एक ऑफिसर गंभीर आवाज में कहता है कि आपके नाम से अवैध पार्सल पकड़ा गया है।",
+      "style": "Shift into a stern, heavy baritone authority; steady intense pace, emphasizing the official claim and punching the words illegal parcel with cold seriousness.",
+      "pause_ms": 220,
+      "start_byte": 212,
+      "end_byte": 427
+    },
+    {
+      "index": 2,
+      "beat_type": "panic",
+      "spoken_text": "घबराहट में दिल की धड़कन तेज होने लगती है और <breath> कमरे का सन्नाटा डरावना लगने लगता है।",
+      "style": "Shaky, fragile, breathless urgency accelerating on the racing heartbeat, then suddenly dropping into a hushed, eerie close-mic dread on the terrifying silence.",
+      "pause_ms": 250,
+      "start_byte": 428,
+      "end_byte": 645
+    },
+    {
+      "index": 3,
+      "beat_type": "tension",
+      "spoken_text": "वो कॉलर धमकी देता है कि अगर तुरंत जुर्माना नहीं भरा तो आपको डिजिटल अरेस्ट कर लिया जाएगा।",
+      "style": "Loud, sharp, escalating intimidation; push tempo forward with rising pitch on the immediate fine threat, then slam down hard and dark on digital arrest.",
+      "pause_ms": 280,
+      "start_byte": 646,
+      "end_byte": 876
+    },
+    {
+      "index": 4,
+      "beat_type": "suspense",
+      "spoken_text": "कांपते हाथों से स्क्रीन को गौर से देखने पर एक अजीब सी तकनीकी कमी नजर आती है।",
+      "style": "Sudden quiet contrast; soft, close-mic hushed tension with a slight trembling fragility at the start, lifting subtly with focused suspicion on the strange technical flaw.",
+      "pause_ms": 240,
+      "start_byte": 877,
+      "end_byte": 1073
+    },
+    {
+      "index": 5,
+      "beat_type": "twist",
+      "spoken_text": "कॉल पर दिख रहे फर्जी अधिकारी की जैकेट का नेमप्लेट <short pause> आपके कॉलेज सीनियर का निकला।",
+      "style": "Sharp sudden clarity and chilling shock; punch fake officer and nameplate briskly, then drop low and cold with stunned precision on the college senior reveal.",
+      "pause_ms": 320,
+      "start_byte": 1074,
+      "end_byte": 1291
+    },
+    {
+      "index": 6,
+      "beat_type": "realization",
+      "spoken_text": "वही सीनियर जिसने इंटरव्यू के बहाने आपका आधार और पैन कार्ड अपने फोन में स्कैन किया था।",
+      "style": "Brisk, piercing realization with rising intensity; bite hard onto the interview excuse, Aadhaar and PAN card, and phone scan to convey bitter betrayal.",
+      "pause_ms": 300,
+      "start_byte": 1292,
+      "end_byte": 1515
+    },
+    {
+      "index": 7,
+      "beat_type": "moral_outro",
+      "spoken_text": "अब आप बताइए—क्या ये अनजान साइबर ठग का जाल था, या आपके भरोसेमंद दोस्त की खतरनाक साजिश थी?",
+      "style": "Commanding Vikram-Betaal storyteller authority at a crisp Shorts pace; punch the opening call to action, lift pitch rhetorically on the cyber scam option, and staircase pitch down word by word on the final dangerous conspiracy question.",
+      "pause_ms": 200,
+      "start_byte": 1516,
+      "end_byte": 1742
+    }
+  ],
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Algenib"
+}

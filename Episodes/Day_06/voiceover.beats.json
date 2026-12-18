@@ -1,0 +1,89 @@
+{
+  "mode": "auto_directed",
+  "director_model": "gemini-4-hydrogen",
+  "beats": [
+    {
+      "index": 0,
+      "beat_type": "hook",
+      "spoken_text": "रात के ढाई बजे सुनसान मेडिकल स्टोर पर फॉर्मासिस्ट ने जैसे ही मेरी नींद की गोलियों का डिब्बा बढ़ाया, <breath> मेरे हाथ कांप उठे।",
+      "style": "Brisk midnight suspense at medium-high energy; lift pitch urgently on रात के ढाई बजे, hold brisk narrative momentum through फॉर्मासिस्ट, then drop low and shaky on मेरे हाथ कांप उठे.",
+      "pause_ms": 250,
+      "start_byte": 0,
+      "end_byte": 317
+    },
+    {
+      "index": 1,
+      "beat_type": "suspense",
+      "spoken_text": "पारदर्शी कैप्सूल के अंदर एक बहुत बारीक चमकता हुआ धातु का कण साफ दिखाई दे रहा था।",
+      "style": "Hushed close-mic eeriness, slightly slower crisp articulation; lean into बारीक चमकता हुआ धातु का कण with tight creeping tension and drop dark at the end.",
+      "pause_ms": 250,
+      "start_byte": 318,
+      "end_byte": 526
+    },
+    {
+      "index": 2,
+      "beat_type": "anger",
+      "spoken_text": "मैंने डिब्बा काउंटर पर पटकते हुए पूछा, मेरी दवा के अंदर कोई चिप क्यों पड़ी है?",
+      "style": "Rapid furious build-up into a sharp loud chest-voice confrontation; spike pitch hard on कोई चिप क्यों पड़ी है with biting disbelief.",
+      "pause_ms": 300,
+      "start_byte": 527,
+      "end_byte": 727
+    },
+    {
+      "index": 3,
+      "beat_type": "dread",
+      "spoken_text": "सामने खड़े उस शख्स के चेहरे पर कोई शिकन नहीं आई, बल्कि उसके होंठों पर ठंडी मुस्कान तैर गई।",
+      "style": "Sudden cold drop in volume to an eerie low register; measured, chilling contrast ending on a dark flat downward inflection on ठंडी मुस्कान तैर गई.",
+      "pause_ms": 250,
+      "start_byte": 728,
+      "end_byte": 960
+    },
+    {
+      "index": 4,
+      "beat_type": "calm_reveal",
+      "spoken_text": "उसने आराम से चश्मा ठीक किया और एक पुराना डिजिटल फॉर्म मेरी तरफ घुमा दिया।",
+      "style": "Soft, eerily unbothered stillness at a steady conversational pace; keep pitch level and controlled to highlight the pharmacist's unsettling calm.",
+      "pause_ms": 200,
+      "start_byte": 961,
+      "end_byte": 1152
+    },
+    {
+      "index": 5,
+      "beat_type": "twist",
+      "spoken_text": "बोला, घबराइए मत साहब, ये कोई जासूसी यंत्र नहीं, बल्कि वही <short pause> एक्सपेरिमेंटल ट्रैकिंग कैप्सूल है।",
+      "style": "Smoothly condescending calm on घबराइए मत साहब with a slight ironic upward lilt, then turn razor-sharp and chillingly clear punching एक्सपेरिमेंटल ट्रैकिंग कैप्सूल.",
+      "pause_ms": 300,
+      "start_byte": 1153,
+      "end_byte": 1409
+    },
+    {
+      "index": 6,
+      "beat_type": "tension",
+      "spoken_text": "मैंने उसे घूरते हुए कहा, मैंने अपनी जान जोखिम में डालने वाले किसी समझौते पर हस्ताक्षर नहीं किए।",
+      "style": "Tight jawed escalating urgency; louder firm chest delivery pushing pitch higher on जान जोखिम and slamming firmly downward on हस्ताक्षर नहीं किए.",
+      "pause_ms": 250,
+      "start_byte": 1410,
+      "end_byte": 1659
+    },
+    {
+      "index": 7,
+      "beat_type": "realization",
+      "spoken_text": "उसने स्क्रीन की तरफ इशारा करते हुए कहा, याद कीजिए, नाइट शिफ्ट के चक्कर में आपने ही ये बॉन्ड साइन किया था।",
+      "style": "Cold mocking authority; subtle smirk on याद कीजिए, rise smoothly through नाइट शिफ्ट के चक्कर में, punch आपने ही sharply, and drop dark on साइन किया था.",
+      "pause_ms": 350,
+      "start_byte": 1660,
+      "end_byte": 1929
+    },
+    {
+      "index": 8,
+      "beat_type": "moral_outro",
+      "spoken_text": "अब आप बताइए—क्या कुछ रुपयों के लालच में अपनी प्राइवेसी बेचना समझदारी है या कॉरपोरेट गुलामी की शुरुआत?",
+      "style": "Commanding Vikram-Betaal storyteller authority at crisp Shorts pace; punch अब firmly, lift rhetorically upward on समझदारी है, then staircase pitch downward word-by-word on कॉरपोरेट गुलामी की शुरुआत.",
+      "pause_ms": 300,
+      "start_byte": 1930,
+      "end_byte": 2197
+    }
+  ],
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Algenib"
+}

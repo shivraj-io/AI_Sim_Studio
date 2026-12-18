@@ -1,0 +1,9 @@
+[submodule "Studio_Backend"]
+	path = Studio_Backend
+	url = https://github.com/shivraj-io/AI_Sim_Studio-Backend.git
+[submodule "Studio_UI"]
+	path = Studio_UI
+	url = https://github.com/shivraj-io/AI_Sim_Studio-UI.git
+[submodule "Simulation_Engine"]
+	path = Simulation_Engine
+	url = https://github.com/shivraj-io/AI_Sim_Studio-Engine.git

@@ -1,0 +1,14 @@
+.env
+.venv/
+.pytest-tmp/
+.test-tmp/
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+Exports/*.mp4
+Approved_Videos/*.mp4
+Studio_Backend/data
+Exports/qa_frames/
+Exports/voice_demos*/
+Exports/*_render.log

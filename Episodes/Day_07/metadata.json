@@ -1,0 +1,119 @@
+{
+  "episode_id": "Day_07",
+  "episode_title_hi": "ATM का खौफनाक फेस स्कैन",
+  "episode_title_en": "(Dead Man Locked)",
+  "trend_angle": "Dark corporate biometric tracking combined with everyday urban isolation in Delhi.",
+  "topic": "An exhausted night-shift worker trapped inside a rain-soaked ATM kiosk as the facial recognition scanner locks the glass door.",
+  "setting": "A rain-soaked glass-walled ATM kiosk in South Delhi at 3:30 AM under flickering neon signage.",
+  "twist_core": "The ATM's facial recognition system is actually a live biometric feed used by the protagonist's insurance company to declare him legally dead after his walking gait matched a hit-and-run victim.",
+  "keywords": [
+    "ATM kiosk",
+    "facial recognition",
+    "Delhi night",
+    "biometric",
+    "insurance scam",
+    "dark psychology",
+    "rain",
+    "security lock",
+    "एटीएम",
+    "फेस स्कैन",
+    "बीमा",
+    "साइबर जाल"
+  ],
+  "word_count": 163,
+  "generator_model": "gemini-3.5-flash-lite",
+  "created_at": "2026-12-12T17:40:01+05:30",
+  "topic_guard_pre": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.25,
+    "reason": "The candidate shares a recurring character trope ('exhausted night-shift worker' around 3 AM) with Day_06 and Day_07, and a late-night enclosed-space trap motif with Day_01, but its rain-soaked ATM kiosk setting and core twist involving an insurance biometric feed and staged hit-and-run identity fraud are completely distinct from all past episodes.",
+    "suggested_pivot": "",
+    "offline_score": 0.184,
+    "offline_shared_concepts": [
+      "am",
+      "own"
+    ],
+    "semantic_model": "gemini-4-hydrogen"
+  },
+  "topic_guard_post": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.12,
+    "reason": "The candidate episode focuses on biometric surveillance, insurance fraud, and a locked glass ATM kiosk trap. None of the past episodes feature an ATM entrapment, facial recognition biometric scams, or insurance fraud declaration.",
+    "suggested_pivot": "",
+    "offline_score": 0.107,
+    "offline_shared_concepts": [
+      "30",
+      "am",
+      "exhausted",
+      "night",
+      "protagonist",
+      "shift",
+      "under",
+      "worker"
+    ],
+    "semantic_model": "gemini-3.5-flash-lite"
+  },
+  "visual_beat_plan": [
+    {
+      "timestamp": "0–5s (Hook)",
+      "description": "Rain streaks hitting the 2D cutout glass kiosk as the heavy automatic door slams shut with a red LED flash."
+    },
+    {
+      "timestamp": "5–25s (Build-up)",
+      "description": "Close-up of the protagonist's shadow-puppet face lit by the eerie blue glow of the ATM screen flashing error codes."
+    },
+    {
+      "timestamp": "25–45s (Twist)",
+      "description": "Snap-zoom on the ATM display as insurance policy documents and a legal death declaration flash across the screen."
+    },
+    {
+      "timestamp": "45–60s (Dilemma)",
+      "description": "Slow pull-back shot showing the isolated kiosk surrounded by dark Delhi fog while the neon sign flickers out completely."
+    }
+  ],
+  "sfx_cues": [
+    "Heavy rain lashing against glass panes with distant thunder rumbling",
+    "Sharp metallic click of automated heavy door locks engaging",
+    "Electronic processing beep and rapid digital scan hum",
+    "Flickering fluorescent tube light electrical buzzing sound",
+    "Muffled mechanical printer spitting out paper receipts"
+  ],
+  "youtube": {
+    "title": "ATM का खौफनाक फेस स्कैन #shorts",
+    "description": "रात के 3:30 बजे एटीएम का दरवाजा लॉक हुआ और स्क्रीन पर आया ऐसा सच जिसे देख रोंगटे खड़े हो जाएं।\n\nComment your thoughts below!\n#shorts #darkpsychology #delhinights #thriller",
+    "tags": [
+      "shorts",
+      "atm scam",
+      "facial recognition",
+      "dark psychology",
+      "delhi night",
+      "suspense story",
+      "ai thriller",
+      "indian urban legend",
+      "psychological thriller",
+      "viral shorts",
+      "hindi horror",
+      "mystery shorts"
+    ]
+  },
+  "instagram": {
+    "caption": "जब मशीन ने कहा— 'आप कानूनी रूप से मर चुके हैं।' 🌧️💳\n\nWould you trust an AI system that claims you don't exist anymore? Drop your thoughts below.",
+    "hashtags": [
+      "reelsindia",
+      "darkpsychology",
+      "thrillerstories",
+      "delhincr",
+      "atmkiosk",
+      "suspense",
+      "aihorror",
+      "mindgames",
+      "creepyencounters",
+      "storytelling",
+      "viralreels",
+      "indianshorts"
+    ]
+  },
+  "word_count_warning": "Word count 163 is outside target window 125-155 words after 2 revision attempts."
+}

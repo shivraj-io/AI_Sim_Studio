@@ -1,0 +1,133 @@
+{
+  "episode_id": "Day_08",
+  "episode_title_hi": "आधी रात की क्लास और नकली चेहरा",
+  "episode_title_en": "(The Impersonator Trap)",
+  "trend_angle": "Dark psychology of AI deepfakes and automated institutional control systems replacing human teachers.",
+  "topic": "An exhausted night-shift teacher realizes his live lecture is an AI playback loop while automated security locks him inside the classroom as an unauthorized imposter.",
+  "setting": "A dimly lit night coaching classroom during a power outage at 2:00 AM with emergency inverter lights humming.",
+  "twist_core": "The coaching institute's facial recognition algorithm locked the classroom door because it flagged the real human teacher as a fake impersonator of the profitable AI avatar broadcasting live.",
+  "keywords": [
+    "AI",
+    "Smart Classroom",
+    "Deepfake",
+    "Facial Recognition",
+    "कोचिंग",
+    "साइबर",
+    "आर्टिफिशियल इंटेलिजेंस",
+    "अवरोध",
+    "Dark Psychology",
+    "Night Shift",
+    "क्लासरूम"
+  ],
+  "word_count": 136,
+  "generator_model": "gemini-3.5-flash-lite",
+  "created_at": "2026-12-14T17:40:42+05:30",
+  "topic_guard_pre": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.28,
+    "reason": "The candidate involves an online coaching class, a recorded video loop, and an AI avatar identity replacement twist. While Day_07 touches upon biometric locking inside a room/kiosk, the core plot, setting, and technological theme of an AI impostor avatar taking over a live broadcast are entirely distinct from past episodes.",
+    "suggested_pivot": "",
+    "offline_score": 0.217,
+    "offline_shared_concepts": [
+      "actually",
+      "am",
+      "as",
+      "exhausted",
+      "facial",
+      "feed",
+      "guard",
+      "inside",
+      "live",
+      "locks",
+      "night",
+      "recognition",
+      "shift",
+      "system",
+      "trapped"
+    ],
+    "semantic_model": "gemini-3.5-flash-lite"
+  },
+  "topic_guard_post": {
+    "is_duplicate": false,
+    "matched_episode": null,
+    "similarity_score": 0.28,
+    "reason": "The candidate episode focuses on an AI avatar takeover, live lecture loop, and corporate impersonation within a night-shift coaching institute. While it shares nocturnal settings and security lock elements with Day_06 and Day_07, the core mechanism of AI avatar identity replacement and classroom automation is entirely unique compared to past episodes.",
+    "suggested_pivot": "",
+    "offline_score": 0.175,
+    "offline_shared_concepts": [
+      "am",
+      "as",
+      "door",
+      "exhausted",
+      "facial",
+      "guard",
+      "him",
+      "inside",
+      "live",
+      "locks",
+      "night",
+      "recognition",
+      "shift",
+      "स्कैन"
+    ],
+    "semantic_model": "gemini-3.5-flash-lite"
+  },
+  "visual_beat_plan": [
+    {
+      "timestamp": "0–5s (Hook)",
+      "description": "Snap-zoom into the green inverter light blinking in a dark 2D cutout coaching classroom at 2:00 AM with stark charcoal shadows."
+    },
+    {
+      "timestamp": "5–25s (Build-up)",
+      "description": "Pan across the teacher silhouette looking at the glowing smart board projecting a looped lecture while paper-cut shadows flicker."
+    },
+    {
+      "timestamp": "25–45s (Twist)",
+      "description": "Red warning text flashes on the biometric lock as the steel door cutout slams shut, trapping the teacher in deep negative space."
+    },
+    {
+      "timestamp": "45–60s (Dilemma)",
+      "description": "Slow push-in on the teacher's profile silhouette staring blankly at the AI avatar beaming from the screen."
+    }
+  ],
+  "sfx_cues": [
+    "Faint hum of emergency inverter lights",
+    "Electronic smart door latch click and heavy thud",
+    "Subtle digital glitch stutter sound",
+    "Distant ticking clock in an empty corridor"
+  ],
+  "youtube": {
+    "title": "जब सिस्टम ने टीचर को ही मान लिया नकली #shorts",
+    "description": "आधी रात को कोचिंग क्लास में फंसा टीचर, जब स्क्रीन पर दिखा उसका अपना ही रिकॉर्डेड एआई लूप। कमेंट में बताएं असली कौन? #AI #Shorts #DarkPsychology #Thriller",
+    "tags": [
+      "shorts",
+      "ai",
+      "dark psychology",
+      "thriller",
+      "coaching",
+      "deepfake",
+      "suspense",
+      "teacher",
+      "tech horror",
+      "viral"
+    ]
+  },
+  "instagram": {
+    "caption": "जब मशीन को आप पर भरोसा न हो और दरवाजा खुद हमेशा के लिए बंद हो जाए। क्या आप पहचान पाएंगे असली और नकली का फर्क? कमेंट में अपनी राय दें।",
+    "hashtags": [
+      "ai",
+      "deepfake",
+      "darkpsychology",
+      "thriller",
+      "suspense",
+      "classroom",
+      "techhorror",
+      "reels",
+      "trending",
+      "story",
+      "psychology",
+      "india"
+    ]
+  }
+}

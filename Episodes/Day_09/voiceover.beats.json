@@ -1,0 +1,80 @@
+{
+  "mode": "auto_directed",
+  "director_model": "gemini-3.8-flash",
+  "beats": [
+    {
+      "index": 0,
+      "beat_type": "hook",
+      "spoken_text": "रात के तीन बजकर पंद्रह मिनट हुए हैं, और स्टेशन का पुराना वक्त हर पल पीछे भाग रहा है।",
+      "style": "Brisk midnight suspense, punchy pitch lift on the opening time, tight breathy pause, then drop low and eerie on 'पीछे भाग रहा है'.",
+      "pause_ms": 280,
+      "start_byte": 0,
+      "end_byte": 214
+    },
+    {
+      "index": 1,
+      "beat_type": "suspense",
+      "spoken_text": "ये सुई एक ही मिनट को बार-बार दोहरा रही है, और मेरे फोन की बैटरी भी फ्रीज हो चुकी है।",
+      "style": "Hushed close-mic tension, steady creeping pace, anxious pitch rise on 'बार-बार दोहरा रही है' and cold flat drop at the end.",
+      "pause_ms": 260,
+      "start_byte": 215,
+      "end_byte": 425
+    },
+    {
+      "index": 2,
+      "beat_type": "dread",
+      "spoken_text": "कमरे के दरवाजे की कुंडी बाहर से जाम है, और इस सन्नाटे में सिवाय मेरी सांसों के कुछ नहीं गूंज रहा।",
+      "style": "Claustrophobic, tight raspy whisper, accelerating slightly on the locked door then hushed dread on 'मेरी सांसों के'.",
+      "pause_ms": 320,
+      "start_byte": 426,
+      "end_byte": 675
+    },
+    {
+      "index": 3,
+      "beat_type": "tension",
+      "spoken_text": "रखे पुराने गैस हीटर की नीली लपटें, मेरी आंखों के सामने अजीब से दायरे बना रही हैं।",
+      "style": "Disoriented, hallucinatory vocal drift, rising pitch on 'नीली लपटें', slowing tempo with a hypnotic eerie tone.",
+      "pause_ms": 250,
+      "start_byte": 676,
+      "end_byte": 885
+    },
+    {
+      "index": 4,
+      "beat_type": "realization",
+      "spoken_text": "दिमाग सुन्न पड़ता जा रहा है <breath> और सीने की तेज जलन बता रही है कि ये समय का चक्र नहीं है।",
+      "style": "Sudden cold clarity through suffocation, heavy trembling chest voice, sharp punch on 'तेज जलन' dropping starkly on 'चक्र नहीं है'.",
+      "pause_ms": 300,
+      "start_byte": 886,
+      "end_byte": 1107
+    },
+    {
+      "index": 5,
+      "beat_type": "panic",
+      "spoken_text": "<gasp> हीटर से रिसती जहरीली गैस धीरे-धीरे मेरे फेफड़ों को पूरी तरह से जाम कर रही है!",
+      "style": "Desperate gasping urgency, rapid accelerating tempo, shaky fragile vocal strain peaking high on 'जाम कर रही है'.",
+      "pause_ms": 340,
+      "start_byte": 1108,
+      "end_byte": 1312
+    },
+    {
+      "index": 6,
+      "beat_type": "twist",
+      "spoken_text": "घड़ी की ये उल्टी सुइयां <short pause> मेरी जिंदगी के आखिरी कुछ मिनटों का सटीक हिसाब दे रही हैं।",
+      "style": "Chilling morbid realization, dark dropping cadence, grim steady emphasis on 'जिंदगी के आखिरी कुछ मिनटों'.",
+      "pause_ms": 400,
+      "start_byte": 1313,
+      "end_byte": 1538
+    },
+    {
+      "index": 7,
+      "beat_type": "moral_outro",
+      "spoken_text": "अब आप बताइए—क्या इस दमघोंट कमरे में खुद को बचाने के लिए मुझे खिड़की तोड़ देनी चाहिए?",
+      "style": "Commanding storyteller authority, strong punch on 'अब', sharp urgent rise on the life-or-death choice, staircase pitch down to the end.",
+      "pause_ms": 350,
+      "start_byte": 1539,
+      "end_byte": 1757
+    }
+  ],
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Algenib"
+}

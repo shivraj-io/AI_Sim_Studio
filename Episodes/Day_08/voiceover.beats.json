@@ -1,0 +1,80 @@
+{
+  "mode": "auto_directed",
+  "director_model": "gemini-3.8-flash",
+  "beats": [
+    {
+      "index": 0,
+      "beat_type": "hook",
+      "spoken_text": "रात के दो बजे हैं... और खाली कोचिंग क्लासरूम में इनवर्टर की हरी बत्ती टिमटिमा रही है।",
+      "style": "Brisk midnight suspense, urgent pitch lift on opening phrase, brief hold, then hushed eerie drop on the inverter light.",
+      "pause_ms": 250,
+      "start_byte": 0,
+      "end_byte": 217
+    },
+    {
+      "index": 1,
+      "beat_type": "suspense",
+      "spoken_text": "स्क्रीन पर मेरे लेक्चर का लाइव फीड चल रहा है, लेकिन मेरे हाथ पूरी तरह खाली हैं।",
+      "style": "Tight creeping tension, quiet close-mic delivery, spine-tingling drop in pitch on realizing hands are empty.",
+      "pause_ms": 300,
+      "start_byte": 218,
+      "end_byte": 421
+    },
+    {
+      "index": 2,
+      "beat_type": "realization",
+      "spoken_text": "गौर करने पर दिखा कि ये लाइव नहीं, बल्कि मेरे ही पुराने रिकॉर्डेड वीडियो का एक लूप है।",
+      "style": "Sharp sudden chill, slow down slightly, cold and dark drop on 'लूप है' with grim dread.",
+      "pause_ms": 320,
+      "start_byte": 422,
+      "end_byte": 641
+    },
+    {
+      "index": 3,
+      "beat_type": "panic",
+      "spoken_text": "<breath> मैं बाहर निकलने को भागा, पर मुख्य लोहे का दरवाजा इलेक्ट्रॉनिकली लॉक हो चुका था!",
+      "style": "Accelerating urgency, shaky frantic breath, pitch spikes high on trying to run and tightens in entrapment.",
+      "pause_ms": 250,
+      "start_byte": 642,
+      "end_byte": 856
+    },
+    {
+      "index": 4,
+      "beat_type": "dread",
+      "spoken_text": "<gasp> स्मार्ट बोर्ड पर एक लाल चेतावनी चमकी... कि क्लासरूम में एक अनाधिकृत व्यक्ति मौजूद है।",
+      "style": "Sudden sharp gasp, voice drops into cold mechanical terror, deliberate pauses conveying imminent danger.",
+      "pause_ms": 300,
+      "start_byte": 857,
+      "end_byte": 1085
+    },
+    {
+      "index": 5,
+      "beat_type": "twist",
+      "spoken_text": "दरवाजे के सेंसर ने मेरा चेहरा स्कैन कर मुझे ही मेरे एआई अवतार का चोर घोषित कर दिया!",
+      "style": "Disbelieving psychological shock, punch key reveal words with bitter stinging intensity, ending dark.",
+      "pause_ms": 350,
+      "start_byte": 1086,
+      "end_byte": 1299
+    },
+    {
+      "index": 6,
+      "beat_type": "anger",
+      "spoken_text": "मैनेजमेंट ने मुनाफा कमाने के लिए मेरी जगह एक आर्टिफिशियल क्लोन को हमेशा के लिए ज़िंदा कर दिया!",
+      "style": "Rapid furious build-up, loud chest resonance, intense biting contempt on 'मुनाफा' and grim despair on final clause.",
+      "pause_ms": 400,
+      "start_byte": 1300,
+      "end_byte": 1546
+    },
+    {
+      "index": 7,
+      "beat_type": "moral_outro",
+      "spoken_text": "अब आप बताइए... यदि सिस्टम ही इंसान को उसकी पहचान से बेदखल कर दे, तो असली मालिक कौन कहलाता है?",
+      "style": "Commanding storyteller authority, strong punch on 'अब', rhetorical rise on the premise, and staircase pitch drop word-by-word on the final chilling question.",
+      "pause_ms": 450,
+      "start_byte": 1547,
+      "end_byte": 1778
+    }
+  ],
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Algenib"
+}
