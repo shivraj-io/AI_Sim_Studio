@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T01:43:08+05:30",
+  "updated_at": "2026-12-19T17:51:49+05:30",
   "episodes": [
     {
       "episode_id": "Day_01",
@@ -270,6 +270,72 @@
       "script_sha256": "05d15db18e369b326e1d8f6474dc80276f78dfa7b188f5387beb469ed726d29a",
       "created_at": "2026-12-19T01:43:08+05:30",
       "status": "published",
+      "media_deleted": false
+    },
+    {
+      "episode_id": "Day_12",
+      "topic": "A roadside dhaba manager ruthlessly breaks a starving child's hand using systemic division and manipulated loyalty.",
+      "setting": "A rustic highway dhaba in India, late night.",
+      "twist_core": "The ruthless manager is actually a pawn caught in a psychological trap, enforcing cruelty to protect his own survival under a masked boss.",
+      "keywords": [
+        "Dhaba",
+        "ढाबा",
+        "Mutton",
+        "मटन",
+        "Collar Trap",
+        "कॉलर ट्रैप",
+        "Betrayal",
+        "धोखा",
+        "Survival",
+        "जीविका"
+      ],
+      "script_sha256": "47de944a1853fa35fa045afae011b3a249a9004d133ba3ac69abb1ff1c300c69",
+      "created_at": "2026-12-19T17:22:37+05:30",
+      "status": "scripted",
+      "media_deleted": false
+    },
+    {
+      "episode_id": "Day_13",
+      "topic": "A roadside dhaba manager ruthlessly breaks a starving child's hand using systemic division and manipulated loyalty.",
+      "setting": "A rustic highway dhaba in India, late night.",
+      "twist_core": "The ruthless manager is actually a pawn caught in a psychological trap, enforcing cruelty to protect his own survival under a masked boss.",
+      "keywords": [
+        "Dhaba",
+        "ढाबा",
+        "Mutton",
+        "मटन",
+        "Collar Trap",
+        "कॉलर ट्रैप",
+        "Betrayal",
+        "धोखा",
+        "Survival",
+        "जीविका"
+      ],
+      "script_sha256": "47de944a1853fa35fa045afae011b3a249a9004d133ba3ac69abb1ff1c300c69",
+      "created_at": "2026-12-19T17:34:42+05:30",
+      "status": "scripted",
+      "media_deleted": false
+    },
+    {
+      "episode_id": "Day_14",
+      "topic": "A roadside dhaba manager ruthlessly breaks a starving child's hand using systemic division and manipulated loyalty.",
+      "setting": "A rustic highway dhaba in India, late night.",
+      "twist_core": "The ruthless manager is actually a pawn caught in a psychological trap, enforcing cruelty to protect his own survival under a masked boss.",
+      "keywords": [
+        "Dhaba",
+        "ढाबा",
+        "Mutton",
+        "मटन",
+        "Collar Trap",
+        "कॉलर ट्रैप",
+        "Betrayal",
+        "धोखा",
+        "Survival",
+        "जीविका"
+      ],
+      "script_sha256": "47de944a1853fa35fa045afae011b3a249a9004d133ba3ac69abb1ff1c300c69",
+      "created_at": "2026-12-19T17:51:49+05:30",
+      "status": "scripted",
       "media_deleted": false
     }
   ]
