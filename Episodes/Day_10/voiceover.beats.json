@@ -1,15 +1,71 @@
 {
-  "mode": "no_auto_direct",
-  "director_model": null,
-  "tts_model": "gemini-3.8-flash-tts",
-  "voice": "Algenib",
+  "mode": "auto_directed",
+  "director_model": "gemini-3.5-flash-lite",
   "beats": [
     {
       "index": 0,
-      "beat_type": "full_script",
-      "spoken_text": "हर तीसरे दिन कबीर की एक ज़रूरी चीज़ गायब हो जाती—कभी बाइक की चाबी, कभी वॉलेट, तो कभी ऑफिस का आईडी कार्ड।\nऔर हर बार उसका रूममेट अमन ही उसे बड़ी आसानी से ढूँढ लाता—ठीक उसी टेबल पर, जहाँ कबीर दो बार चेक कर चुका था।\nपहले कबीर को लगा यह बस थकान है।\nफिर धीरे-धीरे उसे अपनी ही याददाश्त पर शक होने लगा।\nवह हर छोटा फैसला अमन से पूछ कर करने लगा—बैंक पिन, पासवर्ड्स, और घर वालों के कॉल्स भी।\nलेकिन आज रात कबीर ने चुपके से अपना पुराना फोन अलमारी के ऊपर रिकॉर्डिंग पर छोड़ दिया।\nसुबह तीन बजकर पैंतालीस मिनट पर जब उसने वीडियो चलाया... तो उसके हाथ ठंडे पड़ गए।\nअमन कुछ चुरा नहीं रहा था।\nवह तो सोते हुए कबीर के सिरहाने एक छोटी सी चीज़ रख रहा था।\nवह चीज़ क्या थी—और अमन उसका दिमाग़ क्यों कंट्रोल कर रहा था?\nरिवील पार्ट टू में।",
-      "style": "Deep, calm, suspenseful Hindi psychological thriller narrator; intimate close-mic tone, natural pacing, and crisp dramatic pauses.",
-      "pause_ms": 0
+      "beat_type": "hook",
+      "spoken_text": "जो रूममेट खोई चीज़ बार-बार ढूँढ दे—उस पर सबसे पहले शक करना।",
+      "style": "brisk urgent pattern-interrupt suspense, immediate pitch lift on opening phrase, brief hold, then drop low on the hook noun.",
+      "pause_ms": 200,
+      "start_byte": 0,
+      "end_byte": 153
+    },
+    {
+      "index": 1,
+      "beat_type": "suspense",
+      "spoken_text": "कबीर की चाबी, वॉलेट या आईडी गायब होते—अमन उसी टेबल से निकाल लाता।",
+      "style": "slow down slightly, hushed close-mic whisper eeriness, tight creeping tension.",
+      "pause_ms": 180,
+      "start_byte": 154,
+      "end_byte": 323
+    },
+    {
+      "index": 2,
+      "beat_type": "tension",
+      "spoken_text": "खुद पर शक करके कबीर ने बैंक पिन, पासवर्ड और कॉल्स अमन को सौंप दिए।",
+      "style": "fast escalating urgency, rising pitch and intensity.",
+      "pause_ms": 200,
+      "start_byte": 324,
+      "end_byte": 492
+    },
+    {
+      "index": 3,
+      "beat_type": "suspense",
+      "spoken_text": "<breath> आज उसने चुपके से फोन अलमारी पर रिकॉर्डिंग में छोड़ा।",
+      "style": "whispered tension with a slight breath, creeping forward momentum.",
+      "pause_ms": 220,
+      "start_byte": 493,
+      "end_byte": 640
+    },
+    {
+      "index": 4,
+      "beat_type": "panic",
+      "spoken_text": "<gasp> तीन पैंतालीस का वीडियो देखते ही उसके हाथ ठंडे पड़ गए।",
+      "style": "genuinely trembling, shaky fragile breathy delivery, accelerating urgency.",
+      "pause_ms": 250,
+      "start_byte": 641,
+      "end_byte": 787
+    },
+    {
+      "index": 5,
+      "beat_type": "realization",
+      "spoken_text": "अमन कुछ चुरा नहीं रहा था—वह सोते कबीर के सिरहाने कुछ रख रहा था।",
+      "style": "sharp sudden clarity, cold chilling authority; punch key evidence words and drop dark at clause ends.",
+      "pause_ms": 250,
+      "start_byte": 788,
+      "end_byte": 951
+    },
+    {
+      "index": 6,
+      "beat_type": "twist",
+      "spoken_text": "वो क्या था? <short pause> रिवील पार्ट टू में।",
+      "style": "commanding storyteller authority at crisp Shorts pace, dropping dark on the final warning.",
+      "pause_ms": 150,
+      "start_byte": 952,
+      "end_byte": 1045
     }
-  ]
+  ],
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Algenib"
 }

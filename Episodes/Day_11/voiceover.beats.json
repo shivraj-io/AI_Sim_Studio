@@ -1,15 +1,71 @@
 {
-  "mode": "no_auto_direct",
-  "director_model": null,
-  "tts_model": "gemini-3.8-flash-tts",
-  "voice": "Algenib",
+  "mode": "auto_directed",
+  "director_model": "gemini-3.5-flash-lite",
   "beats": [
     {
       "index": 0,
-      "beat_type": "full_script",
-      "spoken_text": "रात तीन बजकर पैंतालीस मिनट पर जब कबीर ने उस हिडन कैमरे का वीडियो ज़ूम किया...\nतो सिरहाने रखी वह चीज़ एक खाली पिल स्ट्रिप और कबीर के नाम की मेमोरी-लॉस स्लिप थी।\nतीन महीने से अमन एक ख़तरनाक खेल खेल रहा था।\nपहले चाबी और वॉलेट छुपा कर कबीर को खुद पर शक करवाया।\nफिर नकली दवा की पट्टियाँ कमरे में रख कर, उसके घर वालों को यकीन दिलाया कि कबीर अपना बैंक और सैलरी नहीं संभाल सकता।\nइसे डार्क साइकोलॉजी में गैसलाइटिंग कहते हैं—पहले इंसान का भरोसा तोड़ो, फिर उसका अकेला सहारा बन जाओ।\nसुबह जब कबीर सबूत लेकर पुलिस के पास जाने लगा...\nतो फोन से वह वीडियो गायब थी—क्योंकि फोन का पासवर्ड भी अमन के पास था।\nअब बताइए—गलती अमन के दिमाग़ की थी, या कबीर के अंधे भरोसे की?",
-      "style": "Deep, calm, suspenseful Hindi psychological thriller narrator; intimate close-mic tone, natural pacing, and crisp dramatic pauses.",
-      "pause_ms": 0
+      "beat_type": "hook",
+      "spoken_text": "हिडन कैमरे का वीडियो ज़ूम करते ही <short pause> कबीर सन्न रह गया।",
+      "style": "brisk urgent suspense, sharp pitch lift on hidden camera, dropping low and dark on Kabir's shock",
+      "pause_ms": 150,
+      "start_byte": 0,
+      "end_byte": 147
+    },
+    {
+      "index": 1,
+      "beat_type": "suspense",
+      "spoken_text": "सिरहाने रखी खाली पिल स्ट्रिप और कबीर की मेमोरी-लॉस स्लिप थी।",
+      "style": "hushed close-mic whisper, slow creeping tension with a dark low register",
+      "pause_ms": 180,
+      "start_byte": 148,
+      "end_byte": 306
+    },
+    {
+      "index": 2,
+      "beat_type": "realization",
+      "spoken_text": "तीन महीने से अमन खुद चाबी-वॉलेट छुपाता रहा।",
+      "style": "sharp cold clarity, rising pitch on Aman, hitting key actions with icy precision",
+      "pause_ms": 150,
+      "start_byte": 307,
+      "end_byte": 420
+    },
+    {
+      "index": 3,
+      "beat_type": "tension",
+      "spoken_text": "फिर नकली दवा रखकर परिवार से बोला—कबीर बैंक और सैलरी नहीं संभाल सकता।",
+      "style": "escalating urgency, fast tempo, building aggressive dramatic momentum",
+      "pause_ms": 200,
+      "start_byte": 421,
+      "end_byte": 601
+    },
+    {
+      "index": 4,
+      "beat_type": "calm_reveal",
+      "spoken_text": "इसे डार्क साइकोलॉजी में गैसलाइटिंग कहते हैं—पहले भरोसा तोड़ो, फिर सहारा बनो।",
+      "style": "quiet sudden contrast, eerie stillness, chilling instructional authority",
+      "pause_ms": 220,
+      "start_byte": 602,
+      "end_byte": 806
+    },
+    {
+      "index": 5,
+      "beat_type": "twist",
+      "spoken_text": "<breath> सुबह कबीर थाने पहुंचा, पर वीडियो गायब थी—क्योंकि पासवर्ड अमन के पास था।",
+      "style": "breath-in gasp, sharp sudden realization, fast frantic tempo ending on a dark heavy drop",
+      "pause_ms": 250,
+      "start_byte": 807,
+      "end_byte": 1003
+    },
+    {
+      "index": 6,
+      "beat_type": "moral_outro",
+      "spoken_text": "अब बताइए—गलती अमन के दिमाग़ की थी, या कबीर के अंधे भरोसे की?",
+      "style": "commanding storyteller authority, punching the opening word Ab, lifting rhetorically, and staircasing pitch down on the final question",
+      "pause_ms": 150,
+      "start_byte": 1004,
+      "end_byte": 1156
     }
-  ]
+  ],
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Algenib"
 }

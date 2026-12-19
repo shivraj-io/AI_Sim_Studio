@@ -1,1132 +1,623 @@
 {
   "episode_id": "Day_10",
-  "durationSec": 56.5,
+  "durationSec": 28.76,
   "audioFile": "audio/day10_mixed.wav",
   "captions": [
     {
       "id": "c-1",
-      "startSec": 0.0,
-      "endSec": 1.774,
+      "startSec": 0.18,
+      "endSec": 1.176,
       "isTwist": false,
       "words": [
         {
-          "text": "Har",
-          "startSec": 0.0,
-          "endSec": 0.242
+          "text": "jo",
+          "startSec": 0.18,
+          "endSec": 0.291
         },
         {
-          "text": "teesre",
-          "startSec": 0.242,
-          "endSec": 0.827
+          "text": "roomamet",
+          "startSec": 0.291,
+          "endSec": 0.683
         },
         {
-          "text": "din",
-          "startSec": 0.827,
-          "endSec": 1.105
+          "text": "khoee",
+          "startSec": 0.683,
+          "endSec": 0.954
         },
         {
-          "text": "Kabir",
-          "startSec": 1.105,
-          "endSec": 1.774
+          "text": "cheez",
+          "startSec": 0.954,
+          "endSec": 1.176
         }
       ]
     },
     {
       "id": "c-2",
-      "startSec": 1.774,
-      "endSec": 2.959,
+      "startSec": 1.176,
+      "endSec": 1.96,
       "isTwist": false,
       "words": [
         {
-          "text": "ki",
-          "startSec": 1.774,
-          "endSec": 1.931
+          "text": "baar-baar",
+          "startSec": 1.176,
+          "endSec": 1.568
         },
         {
-          "text": "ek",
-          "startSec": 1.931,
-          "endSec": 2.173
+          "text": "dhoondh",
+          "startSec": 1.568,
+          "endSec": 1.79
         },
         {
-          "text": "zaroori",
-          "startSec": 2.173,
-          "endSec": 2.645
-        },
-        {
-          "text": "cheez",
-          "startSec": 2.645,
-          "endSec": 2.959
+          "text": "de—",
+          "startSec": 1.79,
+          "endSec": 1.96
         }
       ]
     },
     {
       "id": "c-3",
-      "startSec": 2.959,
-      "endSec": 3.914,
+      "startSec": 1.96,
+      "endSec": 3.344,
       "isTwist": false,
       "words": [
         {
-          "text": "gayab",
-          "startSec": 2.959,
-          "endSec": 3.358
+          "text": "us",
+          "startSec": 1.96,
+          "endSec": 2.506
         },
         {
-          "text": "ho",
-          "startSec": 3.358,
-          "endSec": 3.515
+          "text": "par",
+          "startSec": 2.506,
+          "endSec": 2.676
         },
         {
-          "text": "jaati—",
-          "startSec": 3.515,
-          "endSec": 3.914
+          "text": "sabase",
+          "startSec": 2.676,
+          "endSec": 2.958
+        },
+        {
+          "text": "pahale",
+          "startSec": 2.958,
+          "endSec": 3.344
         }
       ]
     },
     {
       "id": "c-4",
-      "startSec": 3.914,
-      "endSec": 5.567,
+      "startSec": 3.344,
+      "endSec": 3.975,
       "isTwist": false,
       "words": [
         {
-          "text": "kabhi",
-          "startSec": 3.914,
-          "endSec": 4.192
+          "text": "shak",
+          "startSec": 3.344,
+          "endSec": 3.515
         },
         {
-          "text": "bike",
-          "startSec": 4.192,
-          "endSec": 4.831
-        },
-        {
-          "text": "ki",
-          "startSec": 4.831,
-          "endSec": 4.988
-        },
-        {
-          "text": "chaabi,",
-          "startSec": 4.988,
-          "endSec": 5.567
+          "text": "karana.",
+          "startSec": 3.515,
+          "endSec": 3.975
         }
       ]
     },
     {
       "id": "c-5",
-      "startSec": 5.567,
-      "endSec": 6.725,
+      "startSec": 4.41,
+      "endSec": 5.215,
       "isTwist": false,
       "words": [
         {
-          "text": "kabhi",
-          "startSec": 5.567,
-          "endSec": 5.846
+          "text": "kabeer",
+          "startSec": 4.41,
+          "endSec": 4.79
         },
         {
-          "text": "wallet,",
-          "startSec": 5.846,
-          "endSec": 6.725
+          "text": "kee",
+          "startSec": 4.79,
+          "endSec": 4.91
+        },
+        {
+          "text": "chaabee,",
+          "startSec": 4.91,
+          "endSec": 5.215
         }
       ]
     },
     {
       "id": "c-6",
-      "startSec": 6.725,
-      "endSec": 7.852,
+      "startSec": 5.215,
+      "endSec": 6.653,
       "isTwist": false,
       "words": [
         {
-          "text": "to",
-          "startSec": 6.725,
-          "endSec": 6.883
+          "text": "volet",
+          "startSec": 5.215,
+          "endSec": 5.848
         },
         {
-          "text": "kabhi",
-          "startSec": 6.883,
-          "endSec": 7.296
+          "text": "ya",
+          "startSec": 5.848,
+          "endSec": 6.043
         },
         {
-          "text": "office",
-          "startSec": 7.296,
-          "endSec": 7.695
+          "text": "ID",
+          "startSec": 6.043,
+          "endSec": 6.348
         },
         {
-          "text": "ka",
-          "startSec": 7.695,
-          "endSec": 7.852
+          "text": "gaayab",
+          "startSec": 6.348,
+          "endSec": 6.653
         }
       ]
     },
     {
       "id": "c-7",
-      "startSec": 7.852,
-      "endSec": 9.18,
+      "startSec": 6.653,
+      "endSec": 7.858,
       "isTwist": false,
       "words": [
         {
-          "text": "ID",
-          "startSec": 7.852,
-          "endSec": 8.251
+          "text": "hote—",
+          "startSec": 6.653,
+          "endSec": 6.958
         },
         {
-          "text": "card.",
-          "startSec": 8.251,
-          "endSec": 8.94
+          "text": "aman",
+          "startSec": 6.958,
+          "endSec": 7.235
+        },
+        {
+          "text": "usee",
+          "startSec": 7.235,
+          "endSec": 7.448
+        },
+        {
+          "text": "tebal",
+          "startSec": 7.448,
+          "endSec": 7.858
         }
       ]
     },
     {
       "id": "c-8",
-      "startSec": 9.18,
-      "endSec": 10.608,
+      "startSec": 7.858,
+      "endSec": 8.745,
       "isTwist": false,
       "words": [
         {
-          "text": "Aur",
-          "startSec": 9.18,
-          "endSec": 9.593
+          "text": "se",
+          "startSec": 7.858,
+          "endSec": 7.978
         },
         {
-          "text": "har",
-          "startSec": 9.593,
-          "endSec": 9.84
+          "text": "nikaal",
+          "startSec": 7.978,
+          "endSec": 8.311
         },
         {
-          "text": "baar",
-          "startSec": 9.84,
-          "endSec": 10.125
-        },
-        {
-          "text": "uska",
-          "startSec": 10.125,
-          "endSec": 10.608
+          "text": "laata.",
+          "startSec": 8.311,
+          "endSec": 8.745
         }
       ]
     },
     {
       "id": "c-9",
-      "startSec": 10.608,
-      "endSec": 12.069,
+      "startSec": 9.345,
+      "endSec": 10.234,
       "isTwist": false,
       "words": [
         {
-          "text": "roommate",
-          "startSec": 10.608,
-          "endSec": 11.177
+          "text": "khud",
+          "startSec": 9.345,
+          "endSec": 9.558
         },
         {
-          "text": "Aman",
-          "startSec": 11.177,
-          "endSec": 11.549
+          "text": "par",
+          "startSec": 9.558,
+          "endSec": 9.743
         },
         {
-          "text": "hi",
-          "startSec": 11.549,
-          "endSec": 11.785
+          "text": "shak",
+          "startSec": 9.743,
+          "endSec": 9.928
         },
         {
-          "text": "use",
-          "startSec": 11.785,
-          "endSec": 12.069
+          "text": "karake",
+          "startSec": 9.928,
+          "endSec": 10.234
         }
       ]
     },
     {
       "id": "c-10",
-      "startSec": 12.069,
-      "endSec": 13.409,
+      "startSec": 10.234,
+      "endSec": 11.178,
       "isTwist": false,
       "words": [
         {
-          "text": "badi",
-          "startSec": 12.069,
-          "endSec": 12.391
+          "text": "kabeer",
+          "startSec": 10.234,
+          "endSec": 10.539
         },
         {
-          "text": "aasaani",
-          "startSec": 12.391,
-          "endSec": 12.927
+          "text": "ne",
+          "startSec": 10.539,
+          "endSec": 10.659
         },
         {
-          "text": "se",
-          "startSec": 12.927,
-          "endSec": 13.087
+          "text": "bank",
+          "startSec": 10.659,
+          "endSec": 10.9
         },
         {
-          "text": "dhoondh",
-          "startSec": 13.087,
-          "endSec": 13.409
+          "text": "pin,",
+          "startSec": 10.9,
+          "endSec": 11.178
         }
       ]
     },
     {
       "id": "c-11",
-      "startSec": 13.409,
-      "endSec": 15.32,
+      "startSec": 11.178,
+      "endSec": 12.732,
       "isTwist": false,
       "words": [
         {
-          "text": "laata—",
-          "startSec": 13.409,
-          "endSec": 13.818
+          "text": "password",
+          "startSec": 11.178,
+          "endSec": 11.771
         },
         {
-          "text": "theek",
-          "startSec": 13.818,
-          "endSec": 14.102
+          "text": "aur",
+          "startSec": 11.771,
+          "endSec": 11.956
         },
         {
-          "text": "usi",
-          "startSec": 14.102,
-          "endSec": 14.387
+          "text": "kolsa",
+          "startSec": 11.956,
+          "endSec": 12.454
         },
         {
-          "text": "table",
-          "startSec": 14.387,
-          "endSec": 15.32
+          "text": "aman",
+          "startSec": 12.454,
+          "endSec": 12.732
         }
       ]
     },
     {
       "id": "c-12",
-      "startSec": 15.32,
-      "endSec": 16.816,
+      "startSec": 12.732,
+      "endSec": 14.25,
       "isTwist": false,
       "words": [
         {
-          "text": "par,",
-          "startSec": 15.32,
-          "endSec": 15.655
+          "text": "ko",
+          "startSec": 12.732,
+          "endSec": 12.852
         },
         {
-          "text": "jahan",
-          "startSec": 15.655,
-          "endSec": 15.976
+          "text": "saump",
+          "startSec": 12.852,
+          "endSec": 13.093
         },
         {
-          "text": "Kabir",
-          "startSec": 15.976,
-          "endSec": 16.655
-        },
-        {
-          "text": "do",
-          "startSec": 16.655,
-          "endSec": 16.816
+          "text": "die.",
+          "startSec": 13.093,
+          "endSec": 14.04
         }
       ]
     },
     {
       "id": "c-13",
-      "startSec": 16.816,
-      "endSec": 18.81,
+      "startSec": 14.25,
+      "endSec": 15.588,
       "isTwist": false,
       "words": [
         {
-          "text": "baar",
-          "startSec": 16.816,
-          "endSec": 17.1
+          "text": "aaj",
+          "startSec": 14.25,
+          "endSec": 14.427
         },
         {
-          "text": "check",
-          "startSec": 17.1,
-          "endSec": 17.58
+          "text": "usane",
+          "startSec": 14.427,
+          "endSec": 15.034
         },
         {
-          "text": "kar",
-          "startSec": 17.58,
-          "endSec": 17.827
+          "text": "chupake",
+          "startSec": 15.034,
+          "endSec": 15.473
         },
         {
-          "text": "chuka",
-          "startSec": 17.827,
-          "endSec": 18.149
-        },
-        {
-          "text": "tha.",
-          "startSec": 18.149,
-          "endSec": 18.57
+          "text": "se",
+          "startSec": 15.473,
+          "endSec": 15.588
         }
       ]
     },
     {
       "id": "c-14",
-      "startSec": 18.81,
-      "endSec": 19.879,
+      "startSec": 15.588,
+      "endSec": 16.951,
       "isTwist": false,
       "words": [
         {
-          "text": "Pehle",
-          "startSec": 18.81,
-          "endSec": 19.156
+          "text": "phone",
+          "startSec": 15.588,
+          "endSec": 15.791
         },
         {
-          "text": "Kabir",
-          "startSec": 19.156,
-          "endSec": 19.502
+          "text": "alamaaree",
+          "startSec": 15.791,
+          "endSec": 16.199
         },
         {
-          "text": "ko",
-          "startSec": 19.502,
-          "endSec": 19.638
+          "text": "par",
+          "startSec": 16.199,
+          "endSec": 16.376
         },
         {
-          "text": "laga",
-          "startSec": 19.638,
-          "endSec": 19.879
+          "text": "rikording",
+          "startSec": 16.376,
+          "endSec": 16.951
         }
       ]
     },
     {
       "id": "c-15",
-      "startSec": 19.879,
-      "endSec": 21.345,
+      "startSec": 16.951,
+      "endSec": 17.97,
       "isTwist": false,
       "words": [
         {
-          "text": "yeh",
-          "startSec": 19.879,
-          "endSec": 20.163
+          "text": "mein",
+          "startSec": 16.951,
+          "endSec": 17.092
         },
         {
-          "text": "bas",
-          "startSec": 20.163,
-          "endSec": 20.373
-        },
-        {
-          "text": "thakaan",
-          "startSec": 20.373,
-          "endSec": 20.719
-        },
-        {
-          "text": "hai.",
-          "startSec": 20.719,
-          "endSec": 21.075
+          "text": "chhoda.",
+          "startSec": 17.092,
+          "endSec": 17.97
         }
       ]
     },
     {
       "id": "c-16",
-      "startSec": 21.345,
-      "endSec": 23.249,
+      "startSec": 18.36,
+      "endSec": 19.76,
       "isTwist": false,
       "words": [
         {
-          "text": "Phir",
-          "startSec": 21.345,
-          "endSec": 21.74
+          "text": "teen",
+          "startSec": 18.36,
+          "endSec": 18.6
         },
         {
-          "text": "dheere-dheere",
-          "startSec": 21.74,
-          "endSec": 22.293
+          "text": "paintaalees",
+          "startSec": 18.6,
+          "endSec": 19.143
         },
         {
-          "text": "use",
-          "startSec": 22.293,
-          "endSec": 22.538
+          "text": "ka",
+          "startSec": 19.143,
+          "endSec": 19.278
         },
         {
-          "text": "apni",
-          "startSec": 22.538,
-          "endSec": 23.249
+          "text": "video",
+          "startSec": 19.278,
+          "endSec": 19.76
         }
       ]
     },
     {
       "id": "c-17",
-      "startSec": 23.249,
-      "endSec": 24.995,
+      "startSec": 19.76,
+      "endSec": 21.516,
       "isTwist": false,
       "words": [
         {
-          "text": "hi",
-          "startSec": 23.249,
-          "endSec": 23.837
+          "text": "dekhate",
+          "startSec": 19.76,
+          "endSec": 20.136
         },
         {
-          "text": "yaaddaasht",
-          "startSec": 23.837,
-          "endSec": 24.57
+          "text": "hee",
+          "startSec": 20.136,
+          "endSec": 20.377
         },
         {
-          "text": "par",
-          "startSec": 24.57,
-          "endSec": 24.782
+          "text": "usake",
+          "startSec": 20.377,
+          "endSec": 20.721
         },
         {
-          "text": "shak",
-          "startSec": 24.782,
-          "endSec": 24.995
+          "text": "haath",
+          "startSec": 20.721,
+          "endSec": 21.516
         }
       ]
     },
     {
       "id": "c-18",
-      "startSec": 24.995,
-      "endSec": 25.98,
+      "startSec": 21.516,
+      "endSec": 22.455,
       "isTwist": false,
       "words": [
         {
-          "text": "hone",
-          "startSec": 24.995,
-          "endSec": 25.272
+          "text": "thande",
+          "startSec": 21.516,
+          "endSec": 21.787
         },
         {
-          "text": "laga.",
-          "startSec": 25.272,
-          "endSec": 25.74
+          "text": "pad",
+          "startSec": 21.787,
+          "endSec": 22.027
+        },
+        {
+          "text": "gae.",
+          "startSec": 22.027,
+          "endSec": 22.455
         }
       ]
     },
     {
       "id": "c-19",
-      "startSec": 25.98,
-      "endSec": 27.187,
-      "isTwist": false,
+      "startSec": 22.92,
+      "endSec": 23.655,
+      "isTwist": true,
       "words": [
         {
-          "text": "Woh",
-          "startSec": 25.98,
-          "endSec": 26.202
+          "text": "aman",
+          "startSec": 22.92,
+          "endSec": 23.184
         },
         {
-          "text": "har",
-          "startSec": 26.202,
-          "endSec": 26.424
+          "text": "kuch",
+          "startSec": 23.184,
+          "endSec": 23.328
         },
         {
-          "text": "chhota",
-          "startSec": 26.424,
-          "endSec": 26.788
+          "text": "chura",
+          "startSec": 23.328,
+          "endSec": 23.492
         },
         {
-          "text": "faisla",
-          "startSec": 26.788,
-          "endSec": 27.187
+          "text": "nahi",
+          "startSec": 23.492,
+          "endSec": 23.655,
+          "emphasis": "crimson"
         }
       ]
     },
     {
       "id": "c-20",
-      "startSec": 27.187,
-      "endSec": 28.277,
-      "isTwist": false,
+      "startSec": 23.655,
+      "endSec": 24.015,
+      "isTwist": true,
       "words": [
         {
-          "text": "Aman",
-          "startSec": 27.187,
-          "endSec": 27.521
+          "text": "raha",
+          "startSec": 23.655,
+          "endSec": 23.89
         },
         {
-          "text": "se",
-          "startSec": 27.521,
-          "endSec": 27.665
-        },
-        {
-          "text": "pooch",
-          "startSec": 27.665,
-          "endSec": 28.055
-        },
-        {
-          "text": "kar",
-          "startSec": 28.055,
-          "endSec": 28.277
+          "text": "tha—",
+          "startSec": 23.89,
+          "endSec": 24.015
         }
       ]
     },
     {
       "id": "c-21",
-      "startSec": 28.277,
-      "endSec": 28.977,
+      "startSec": 24.015,
+      "endSec": 24.593,
       "isTwist": true,
       "words": [
         {
-          "text": "karne",
-          "startSec": 28.277,
-          "endSec": 28.644
+          "text": "vah",
+          "startSec": 24.015,
+          "endSec": 24.141
         },
         {
-          "text": "laga—",
-          "startSec": 28.644,
-          "endSec": 28.977,
-          "emphasis": "crimson"
+          "text": "sote",
+          "startSec": 24.141,
+          "endSec": 24.304
+        },
+        {
+          "text": "kabeer",
+          "startSec": 24.304,
+          "endSec": 24.512
+        },
+        {
+          "text": "ke",
+          "startSec": 24.512,
+          "endSec": 24.593
         }
       ]
     },
     {
       "id": "c-22",
-      "startSec": 28.977,
-      "endSec": 29.854,
+      "startSec": 24.593,
+      "endSec": 25.53,
       "isTwist": true,
       "words": [
         {
-          "text": "bank",
-          "startSec": 28.977,
-          "endSec": 29.52
+          "text": "sirahaane",
+          "startSec": 24.593,
+          "endSec": 24.901
         },
         {
-          "text": "PIN,",
-          "startSec": 29.52,
-          "endSec": 29.854,
-          "emphasis": "crimson"
+          "text": "kuch",
+          "startSec": 24.901,
+          "endSec": 25.046
+        },
+        {
+          "text": "rakh",
+          "startSec": 25.046,
+          "endSec": 25.172
+        },
+        {
+          "text": "raha",
+          "startSec": 25.172,
+          "endSec": 25.316
+        },
+        {
+          "text": "tha.",
+          "startSec": 25.316,
+          "endSec": 25.53
         }
       ]
     },
     {
       "id": "c-23",
-      "startSec": 29.854,
-      "endSec": 31.943,
+      "startSec": 25.965,
+      "endSec": 27.097,
       "isTwist": true,
       "words": [
         {
-          "text": "passwords,",
-          "startSec": 29.854,
-          "endSec": 30.892
+          "text": "vo",
+          "startSec": 25.965,
+          "endSec": 26.078
         },
         {
-          "text": "aur",
-          "startSec": 30.892,
-          "endSec": 31.114
+          "text": "kya",
+          "startSec": 26.078,
+          "endSec": 26.303
         },
         {
-          "text": "ghar",
-          "startSec": 31.114,
-          "endSec": 31.621
-        },
-        {
-          "text": "waalon",
-          "startSec": 31.621,
-          "endSec": 31.943,
-          "emphasis": "crimson"
+          "text": "tha?",
+          "startSec": 26.303,
+          "endSec": 27.097
         }
       ]
     },
     {
       "id": "c-24",
-      "startSec": 31.943,
-      "endSec": 32.865,
+      "startSec": 27.097,
+      "endSec": 28.77,
       "isTwist": true,
       "words": [
         {
-          "text": "ke",
-          "startSec": 31.943,
-          "endSec": 32.088
+          "text": "riveel",
+          "startSec": 27.097,
+          "endSec": 27.949
         },
         {
-          "text": "calls",
-          "startSec": 32.088,
-          "endSec": 32.488
+          "text": "paarta",
+          "startSec": 27.949,
+          "endSec": 28.261
         },
         {
-          "text": "bhi.",
-          "startSec": 32.488,
-          "endSec": 32.865
-        }
-      ]
-    },
-    {
-      "id": "c-25",
-      "startSec": 33.195,
-      "endSec": 34.477,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "Lekin",
-          "startSec": 33.195,
-          "endSec": 33.689
-        },
-        {
-          "text": "aaj",
-          "startSec": 33.689,
-          "endSec": 33.896
-        },
-        {
-          "text": "raat",
-          "startSec": 33.896,
-          "endSec": 34.135
-        },
-        {
-          "text": "Kabir",
-          "startSec": 34.135,
-          "endSec": 34.477,
-          "emphasis": "crimson"
-        }
-      ]
-    },
-    {
-      "id": "c-26",
-      "startSec": 34.477,
-      "endSec": 35.628,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "ne",
-          "startSec": 34.477,
-          "endSec": 34.612
-        },
-        {
-          "text": "chupke",
-          "startSec": 34.612,
-          "endSec": 35.151
-        },
-        {
-          "text": "se",
-          "startSec": 35.151,
-          "endSec": 35.286
-        },
-        {
-          "text": "apna",
-          "startSec": 35.286,
-          "endSec": 35.628,
-          "emphasis": "crimson"
-        }
-      ]
-    },
-    {
-      "id": "c-27",
-      "startSec": 35.628,
-      "endSec": 37.304,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "puraana",
-          "startSec": 35.628,
-          "endSec": 36.183
-        },
-        {
-          "text": "phone",
-          "startSec": 36.183,
-          "endSec": 36.422
-        },
-        {
-          "text": "almaari",
-          "startSec": 36.422,
-          "endSec": 37.169
-        },
-        {
-          "text": "ke",
-          "startSec": 37.169,
-          "endSec": 37.304
-        }
-      ]
-    },
-    {
-      "id": "c-28",
-      "startSec": 37.304,
-      "endSec": 39.525,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "upar",
-          "startSec": 37.304,
-          "endSec": 37.615
-        },
-        {
-          "text": "recording",
-          "startSec": 37.615,
-          "endSec": 38.29
-        },
-        {
-          "text": "par",
-          "startSec": 38.29,
-          "endSec": 38.497
-        },
-        {
-          "text": "chhod",
-          "startSec": 38.497,
-          "endSec": 38.767
-        },
-        {
-          "text": "diya.",
-          "startSec": 38.767,
-          "endSec": 39.255,
-          "emphasis": "crimson"
-        }
-      ]
-    },
-    {
-      "id": "c-29",
-      "startSec": 39.525,
-      "endSec": 41.214,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "Subah",
-          "startSec": 39.525,
-          "endSec": 39.851
-        },
-        {
-          "text": "teen",
-          "startSec": 39.851,
-          "endSec": 40.229
-        },
-        {
-          "text": "bajkar",
-          "startSec": 40.229,
-          "endSec": 40.624
-        },
-        {
-          "text": "paintaalis",
-          "startSec": 40.624,
-          "endSec": 41.214,
-          "emphasis": "crimson"
-        }
-      ]
-    },
-    {
-      "id": "c-30",
-      "startSec": 41.214,
-      "endSec": 42.262,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "minute",
-          "startSec": 41.214,
-          "endSec": 41.54
-        },
-        {
-          "text": "par",
-          "startSec": 41.54,
-          "endSec": 41.738
-        },
-        {
-          "text": "jab",
-          "startSec": 41.738,
-          "endSec": 41.936
-        },
-        {
-          "text": "usne",
-          "startSec": 41.936,
-          "endSec": 42.262,
-          "emphasis": "crimson"
-        }
-      ]
-    },
-    {
-      "id": "c-31",
-      "startSec": 42.262,
-      "endSec": 43.837,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "video",
-          "startSec": 42.262,
-          "endSec": 42.648
-        },
-        {
-          "text": "chalaya...",
-          "startSec": 42.648,
-          "endSec": 43.383
-        },
-        {
-          "text": "to",
-          "startSec": 43.383,
-          "endSec": 43.511
-        },
-        {
-          "text": "uske",
-          "startSec": 43.511,
-          "endSec": 43.837,
-          "emphasis": "crimson"
-        }
-      ]
-    },
-    {
-      "id": "c-32",
-      "startSec": 43.837,
-      "endSec": 45.21,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "haath",
-          "startSec": 43.837,
-          "endSec": 44.065
-        },
-        {
-          "text": "thande",
-          "startSec": 44.065,
-          "endSec": 44.577
-        },
-        {
-          "text": "pad",
-          "startSec": 44.577,
-          "endSec": 44.805
-        },
-        {
-          "text": "gaye.",
-          "startSec": 44.805,
-          "endSec": 45.21
-        }
-      ]
-    },
-    {
-      "id": "c-33",
-      "startSec": 45.6,
-      "endSec": 46.555,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "Aman",
-          "startSec": 45.6,
-          "endSec": 45.847
-        },
-        {
-          "text": "kuch",
-          "startSec": 45.847,
-          "endSec": 46.037
-        },
-        {
-          "text": "chura",
-          "startSec": 46.037,
-          "endSec": 46.341
-        },
-        {
-          "text": "nahi",
-          "startSec": 46.341,
-          "endSec": 46.555,
-          "emphasis": "crimson"
-        }
-      ]
-    },
-    {
-      "id": "c-34",
-      "startSec": 46.555,
-      "endSec": 47.265,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "raha",
-          "startSec": 46.555,
-          "endSec": 46.745
-        },
-        {
-          "text": "tha.",
-          "startSec": 46.745,
-          "endSec": 47.025
-        }
-      ]
-    },
-    {
-      "id": "c-35",
-      "startSec": 47.265,
-      "endSec": 48.168,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "Woh",
-          "startSec": 47.265,
-          "endSec": 47.485
-        },
-        {
-          "text": "to",
-          "startSec": 47.485,
-          "endSec": 47.629
-        },
-        {
-          "text": "sote",
-          "startSec": 47.629,
-          "endSec": 47.915
-        },
-        {
-          "text": "hue",
-          "startSec": 47.915,
-          "endSec": 48.168
-        }
-      ]
-    },
-    {
-      "id": "c-36",
-      "startSec": 48.168,
-      "endSec": 49.435,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "Kabir",
-          "startSec": 48.168,
-          "endSec": 48.532
-        },
-        {
-          "text": "ke",
-          "startSec": 48.532,
-          "endSec": 48.675
-        },
-        {
-          "text": "sirhaane",
-          "startSec": 48.675,
-          "endSec": 49.215
-        },
-        {
-          "text": "ek",
-          "startSec": 49.215,
-          "endSec": 49.435
-        }
-      ]
-    },
-    {
-      "id": "c-37",
-      "startSec": 49.435,
-      "endSec": 50.687,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "chhoti",
-          "startSec": 49.435,
-          "endSec": 49.917
-        },
-        {
-          "text": "si",
-          "startSec": 49.917,
-          "endSec": 50.06
-        },
-        {
-          "text": "cheez",
-          "startSec": 50.06,
-          "endSec": 50.347
-        },
-        {
-          "text": "rakh",
-          "startSec": 50.347,
-          "endSec": 50.687
-        }
-      ]
-    },
-    {
-      "id": "c-38",
-      "startSec": 50.687,
-      "endSec": 51.57,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "raha",
-          "startSec": 50.687,
-          "endSec": 50.94
-        },
-        {
-          "text": "tha.",
-          "startSec": 50.94,
-          "endSec": 51.315
-        }
-      ]
-    },
-    {
-      "id": "c-39",
-      "startSec": 51.57,
-      "endSec": 52.277,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "Woh",
-          "startSec": 51.57,
-          "endSec": 51.724
-        },
-        {
-          "text": "cheez",
-          "startSec": 51.724,
-          "endSec": 51.924,
-          "emphasis": "crimson"
-        },
-        {
-          "text": "kya",
-          "startSec": 51.924,
-          "endSec": 52.124
-        },
-        {
-          "text": "thi—",
-          "startSec": 52.124,
-          "endSec": 52.277
-        }
-      ]
-    },
-    {
-      "id": "c-40",
-      "startSec": 52.277,
-      "endSec": 53.755,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "aur",
-          "startSec": 52.277,
-          "endSec": 52.791
-        },
-        {
-          "text": "Aman",
-          "startSec": 52.791,
-          "endSec": 53.202
-        },
-        {
-          "text": "uska",
-          "startSec": 53.202,
-          "endSec": 53.455
-        },
-        {
-          "text": "dimag",
-          "startSec": 53.455,
-          "endSec": 53.755,
-          "emphasis": "crimson"
-        }
-      ]
-    },
-    {
-      "id": "c-41",
-      "startSec": 53.755,
-      "endSec": 55.2,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "kyun",
-          "startSec": 53.755,
-          "endSec": 54.053
-        },
-        {
-          "text": "control",
-          "startSec": 54.053,
-          "endSec": 54.43,
-          "emphasis": "crimson"
-        },
-        {
-          "text": "kar",
-          "startSec": 54.43,
-          "endSec": 54.584
-        },
-        {
-          "text": "raha",
-          "startSec": 54.584,
-          "endSec": 54.76
-        },
-        {
-          "text": "tha?",
-          "startSec": 54.76,
-          "endSec": 54.945
-        }
-      ]
-    },
-    {
-      "id": "c-42",
-      "startSec": 55.2,
-      "endSec": 56.49,
-      "isTwist": true,
-      "words": [
-        {
-          "text": "Reveal",
-          "startSec": 55.2,
-          "endSec": 55.474,
-          "emphasis": "crimson"
-        },
-        {
-          "text": "Part",
-          "startSec": 55.474,
-          "endSec": 56.004,
-          "emphasis": "crimson"
-        },
-        {
-          "text": "2",
-          "startSec": 56.004,
-          "endSec": 56.103,
-          "emphasis": "crimson"
+          "text": "too",
+          "startSec": 28.261,
+          "endSec": 28.374
         },
         {
           "text": "mein.",
-          "startSec": 56.103,
-          "endSec": 56.49,
+          "startSec": 28.374,
+          "endSec": 28.77,
           "emphasis": "crimson"
         }
       ]

@@ -1,203 +1,498 @@
 {
   "audio_file": "voiceover.wav",
-  "duration": 56.5,
+  "duration": 28.78,
   "language": "hi",
   "segments": [
     {
       "start": 0.0,
-      "end": 12.86,
-      "text": "हर तीस्रे दिन कबीर की अक सरूरी जीस अप हो जाती, कबी बापी की जाबी, कबी बालेत, तो कबी यादी कार।।।।।।।।।।।।।।।।",
+      "end": 28.76,
+      "text": "दीखो अस्चिँ गप्रिद்சे औहे भ्रुप्र के invest-to-thuld- compartir perfect-to-thunder-to-nothing-to-to-thunder-to-thunder-to-thunder-to-nothing-to-Wit-to-Street-to-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-No-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-no-Nur-NO-Nur-no-",
       "words": [
         {
-          "word": "हर",
+          "word": "दीखो",
           "start": 0.0,
-          "end": 0.3,
-          "prob": 0.028
+          "end": 0.42,
+          "prob": 0.085
         },
         {
-          "word": "तीस्रे",
-          "start": 0.3,
-          "end": 1.06,
-          "prob": 0.382
+          "word": "अस्चिँ",
+          "start": 0.42,
+          "end": 0.5,
+          "prob": 0.188
         },
         {
-          "word": "दिन",
-          "start": 1.06,
-          "end": 1.34,
-          "prob": 0.409
+          "word": "गप्रिद்சे",
+          "start": 0.5,
+          "end": 3.2,
+          "prob": 0.143
         },
         {
-          "word": "कबीर",
-          "start": 1.34,
-          "end": 2.14,
-          "prob": 0.6
-        },
-        {
-          "word": "की",
-          "start": 2.14,
-          "end": 2.26,
-          "prob": 0.727
-        },
-        {
-          "word": "अक",
-          "start": 2.26,
-          "end": 2.54,
-          "prob": 0.191
-        },
-        {
-          "word": "सरूरी",
-          "start": 2.54,
-          "end": 3.12,
-          "prob": 0.624
-        },
-        {
-          "word": "जीस",
-          "start": 3.12,
-          "end": 3.56,
-          "prob": 0.557
-        },
-        {
-          "word": "अप",
-          "start": 3.56,
+          "word": "औहे",
+          "start": 3.2,
           "end": 3.92,
-          "prob": 0.293
+          "prob": 0.181
         },
         {
-          "word": "हो",
+          "word": "भ्रुप्र",
           "start": 3.92,
-          "end": 4.0,
+          "end": 9.52,
+          "prob": 0.311
+        },
+        {
+          "word": "के",
+          "start": 9.52,
+          "end": 9.66,
+          "prob": 0.122
+        },
+        {
+          "word": "invest",
+          "start": 9.66,
+          "end": 10.7,
+          "prob": 0.0
+        },
+        {
+          "word": "-to",
+          "start": 10.7,
+          "end": 12.08,
+          "prob": 0.007
+        },
+        {
+          "word": "-thuld",
+          "start": 12.08,
+          "end": 12.08,
+          "prob": 0.306
+        },
+        {
+          "word": "-",
+          "start": 12.08,
+          "end": 12.72,
+          "prob": 0.204
+        },
+        {
+          "word": "compartir",
+          "start": 12.72,
+          "end": 12.84,
+          "prob": 0.0
+        },
+        {
+          "word": "perfect",
+          "start": 12.84,
+          "end": 20.0,
+          "prob": 0.0
+        },
+        {
+          "word": "-to",
+          "start": 20.0,
+          "end": 20.06,
+          "prob": 0.303
+        },
+        {
+          "word": "-thunder",
+          "start": 20.06,
+          "end": 20.46,
+          "prob": 0.476
+        },
+        {
+          "word": "-to",
+          "start": 20.46,
+          "end": 20.98,
+          "prob": 0.247
+        },
+        {
+          "word": "-nothing",
+          "start": 20.98,
+          "end": 20.98,
           "prob": 0.485
         },
         {
-          "word": "जाती,",
-          "start": 4.0,
-          "end": 4.42,
-          "prob": 0.558
+          "word": "-to",
+          "start": 20.98,
+          "end": 20.98,
+          "prob": 0.448
         },
         {
-          "word": "कबी",
-          "start": 4.66,
-          "end": 4.96,
-          "prob": 0.831
+          "word": "-to",
+          "start": 20.98,
+          "end": 20.98,
+          "prob": 0.5
         },
         {
-          "word": "बापी",
-          "start": 4.96,
-          "end": 5.3,
-          "prob": 0.504
+          "word": "-thunder",
+          "start": 20.98,
+          "end": 20.98,
+          "prob": 0.704
         },
         {
-          "word": "की",
-          "start": 5.3,
-          "end": 5.44,
-          "prob": 0.474
+          "word": "-to",
+          "start": 20.98,
+          "end": 20.98,
+          "prob": 0.849
         },
         {
-          "word": "जाबी,",
-          "start": 5.44,
-          "end": 5.94,
-          "prob": 0.66
+          "word": "-thunder",
+          "start": 20.98,
+          "end": 20.98,
+          "prob": 0.658
         },
         {
-          "word": "कबी",
-          "start": 6.22,
-          "end": 6.54,
-          "prob": 0.923
+          "word": "-to",
+          "start": 20.98,
+          "end": 20.98,
+          "prob": 0.926
         },
         {
-          "word": "बालेत,",
-          "start": 6.54,
-          "end": 7.04,
-          "prob": 0.456
+          "word": "-thunder",
+          "start": 20.98,
+          "end": 20.98,
+          "prob": 0.688
         },
         {
-          "word": "तो",
-          "start": 7.22,
-          "end": 7.4,
-          "prob": 0.516
+          "word": "-to",
+          "start": 20.98,
+          "end": 20.98,
+          "prob": 0.955
         },
         {
-          "word": "कबी",
-          "start": 7.4,
-          "end": 7.66,
-          "prob": 0.903
+          "word": "-nothing",
+          "start": 20.98,
+          "end": 21.06,
+          "prob": 0.653
         },
         {
-          "word": "यादी",
-          "start": 7.66,
-          "end": 8.6,
-          "prob": 0.383
+          "word": "-to",
+          "start": 21.06,
+          "end": 21.06,
+          "prob": 0.955
         },
         {
-          "word": "कार।।।।।।।।।।।।।।।।",
-          "start": 8.6,
-          "end": 12.86,
-          "prob": 0.662
-        }
-      ]
-    },
-    {
-      "start": 12.86,
-      "end": 14.96,
-      "text": "।।।।।।",
-      "words": [
+          "word": "-Wit",
+          "start": 21.06,
+          "end": 21.06,
+          "prob": 0.339
+        },
         {
-          "word": "।।।।।।",
-          "start": 12.86,
-          "end": 14.96,
-          "prob": 0.637
-        }
-      ]
-    },
-    {
-      "start": 16.54,
-      "end": 17.94,
-      "text": "।।।।।।",
-      "words": [
+          "word": "-to",
+          "start": 21.06,
+          "end": 21.06,
+          "prob": 0.887
+        },
         {
-          "word": "।।।।।।",
-          "start": 16.54,
-          "end": 17.94,
-          "prob": 0.638
-        }
-      ]
-    },
-    {
-      "start": 46.52,
-      "end": 47.92,
-      "text": "।।",
-      "words": [
+          "word": "-Street",
+          "start": 21.06,
+          "end": 21.06,
+          "prob": 0.444
+        },
         {
-          "word": "।।",
-          "start": 46.52,
-          "end": 47.92,
-          "prob": 0.41
-        }
-      ]
-    },
-    {
-      "start": 54.64,
-      "end": 56.04,
-      "text": "।।",
-      "words": [
+          "word": "-to",
+          "start": 21.06,
+          "end": 21.06,
+          "prob": 0.803
+        },
         {
-          "word": "।।",
-          "start": 54.64,
-          "end": 56.04,
-          "prob": 0.431
-        }
-      ]
-    },
-    {
-      "start": 56.04,
-      "end": 56.46,
-      "text": "।।।।।।।।।।",
-      "words": [
+          "word": "-Nur",
+          "start": 21.06,
+          "end": 21.06,
+          "prob": 0.367
+        },
         {
-          "word": "।।।।।।।।।।",
-          "start": 56.04,
-          "end": 56.46,
-          "prob": 0.733
+          "word": "-no",
+          "start": 21.06,
+          "end": 21.06,
+          "prob": 0.146
+        },
+        {
+          "word": "-Nur",
+          "start": 21.06,
+          "end": 21.16,
+          "prob": 0.567
+        },
+        {
+          "word": "-no",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.799
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.86
+        },
+        {
+          "word": "-no",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.85
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.942
+        },
+        {
+          "word": "-no",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.937
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.959
+        },
+        {
+          "word": "-no",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.964
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.975
+        },
+        {
+          "word": "-no",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.969
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.978
+        },
+        {
+          "word": "-no",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.966
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.982
+        },
+        {
+          "word": "-no",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.976
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.98
+        },
+        {
+          "word": "-no",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.964
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.982
+        },
+        {
+          "word": "-No",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.502
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.974
+        },
+        {
+          "word": "-no",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.964
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.987
+        },
+        {
+          "word": "-no",
+          "start": 21.16,
+          "end": 21.16,
+          "prob": 0.927
+        },
+        {
+          "word": "-Nur",
+          "start": 21.16,
+          "end": 21.2,
+          "prob": 0.985
+        },
+        {
+          "word": "-no",
+          "start": 21.2,
+          "end": 21.2,
+          "prob": 0.828
+        },
+        {
+          "word": "-Nur",
+          "start": 21.2,
+          "end": 21.3,
+          "prob": 0.984
+        },
+        {
+          "word": "-no",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.952
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.987
+        },
+        {
+          "word": "-no",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.966
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.987
+        },
+        {
+          "word": "-no",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.961
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.986
+        },
+        {
+          "word": "-no",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.936
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.988
+        },
+        {
+          "word": "-no",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.928
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.985
+        },
+        {
+          "word": "-no",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.726
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.984
+        },
+        {
+          "word": "-no",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.922
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.986
+        },
+        {
+          "word": "-no",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.948
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.986
+        },
+        {
+          "word": "-no",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.95
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.984
+        },
+        {
+          "word": "-no",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.779
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.988
+        },
+        {
+          "word": "-NO",
+          "start": 21.3,
+          "end": 21.3,
+          "prob": 0.506
+        },
+        {
+          "word": "-Nur",
+          "start": 21.3,
+          "end": 28.76,
+          "prob": 0.985
+        },
+        {
+          "word": "-no",
+          "start": 28.76,
+          "end": 28.76,
+          "prob": 0.673
+        },
+        {
+          "word": "-",
+          "start": 28.76,
+          "end": 28.76,
+          "prob": 0.996
         }
       ]
     }
